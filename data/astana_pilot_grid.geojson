@@ -1,0 +1,7500 @@
+{
+  "type": "FeatureCollection",
+  "name": "astana_pilot_300m_grid",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "EPSG:32642"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "AST_00_00",
+      "properties": {
+        "grid_id": "AST_00_00",
+        "row": 0,
+        "col": 0,
+        "block_id": "BLK_0_0",
+        "crs": "EPSG:32642",
+        "min_x": 665000.0,
+        "min_y": 5665000.0,
+        "max_x": 665300.0,
+        "max_y": 5665300.0,
+        "center_lat": 51.11635,
+        "center_lon": 71.41215,
+        "ndvi": 0.2173,
+        "built_up_frac": 0.2565,
+        "bare_ground_frac": 0.55,
+        "water_frac": 0.0132,
+        "lst_celsius": 36.602,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 18.75,
+        "ndvi_deficit_pct": 16.67
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.41,
+              51.115
+            ],
+            [
+              71.4143,
+              51.115
+            ],
+            [
+              71.4143,
+              51.1177
+            ],
+            [
+              71.41,
+              51.1177
+            ],
+            [
+              71.41,
+              51.115
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_00_01",
+      "properties": {
+        "grid_id": "AST_00_01",
+        "row": 0,
+        "col": 1,
+        "block_id": "BLK_0_0",
+        "crs": "EPSG:32642",
+        "min_x": 665300.0,
+        "min_y": 5665000.0,
+        "max_x": 665600.0,
+        "max_y": 5665300.0,
+        "center_lat": 51.11635,
+        "center_lon": 71.41645,
+        "ndvi": 0.2572,
+        "built_up_frac": 0.1491,
+        "bare_ground_frac": 0.55,
+        "water_frac": 0.0293,
+        "lst_celsius": 34.235,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 3.47,
+        "ndvi_deficit_pct": 14.58
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4143,
+              51.115
+            ],
+            [
+              71.4186,
+              51.115
+            ],
+            [
+              71.4186,
+              51.1177
+            ],
+            [
+              71.4143,
+              51.1177
+            ],
+            [
+              71.4143,
+              51.115
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_00_02",
+      "properties": {
+        "grid_id": "AST_00_02",
+        "row": 0,
+        "col": 2,
+        "block_id": "BLK_0_0",
+        "crs": "EPSG:32642",
+        "min_x": 665600.0,
+        "min_y": 5665000.0,
+        "max_x": 665900.0,
+        "max_y": 5665300.0,
+        "center_lat": 51.11635,
+        "center_lon": 71.42075,
+        "ndvi": 0.3577,
+        "built_up_frac": 0.2979,
+        "bare_ground_frac": 0.4919,
+        "water_frac": 0.0135,
+        "lst_celsius": 34.941,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 6.94,
+        "ndvi_deficit_pct": 6.25
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4186,
+              51.115
+            ],
+            [
+              71.4229,
+              51.115
+            ],
+            [
+              71.4229,
+              51.1177
+            ],
+            [
+              71.4186,
+              51.1177
+            ],
+            [
+              71.4186,
+              51.115
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_00_03",
+      "properties": {
+        "grid_id": "AST_00_03",
+        "row": 0,
+        "col": 3,
+        "block_id": "BLK_0_1",
+        "crs": "EPSG:32642",
+        "min_x": 665900.0,
+        "min_y": 5665000.0,
+        "max_x": 666200.0,
+        "max_y": 5665300.0,
+        "center_lat": 51.11635,
+        "center_lon": 71.42505,
+        "ndvi": 0.3679,
+        "built_up_frac": 0.3366,
+        "bare_ground_frac": 0.4364,
+        "water_frac": 0.0247,
+        "lst_celsius": 34.136,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 2.78,
+        "ndvi_deficit_pct": 5.56
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4229,
+              51.115
+            ],
+            [
+              71.4272,
+              51.115
+            ],
+            [
+              71.4272,
+              51.1177
+            ],
+            [
+              71.4229,
+              51.1177
+            ],
+            [
+              71.4229,
+              51.115
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_00_04",
+      "properties": {
+        "grid_id": "AST_00_04",
+        "row": 0,
+        "col": 4,
+        "block_id": "BLK_0_1",
+        "crs": "EPSG:32642",
+        "min_x": 666200.0,
+        "min_y": 5665000.0,
+        "max_x": 666500.0,
+        "max_y": 5665300.0,
+        "center_lat": 51.11635,
+        "center_lon": 71.42935,
+        "ndvi": 0.3412,
+        "built_up_frac": 0.3846,
+        "bare_ground_frac": 0.4258,
+        "water_frac": 0.0019,
+        "lst_celsius": 35.469,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 9.72,
+        "ndvi_deficit_pct": 7.64
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4272,
+              51.115
+            ],
+            [
+              71.4315,
+              51.115
+            ],
+            [
+              71.4315,
+              51.1177
+            ],
+            [
+              71.4272,
+              51.1177
+            ],
+            [
+              71.4272,
+              51.115
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_00_05",
+      "properties": {
+        "grid_id": "AST_00_05",
+        "row": 0,
+        "col": 5,
+        "block_id": "BLK_0_1",
+        "crs": "EPSG:32642",
+        "min_x": 666500.0,
+        "min_y": 5665000.0,
+        "max_x": 666800.0,
+        "max_y": 5665300.0,
+        "center_lat": 51.11635,
+        "center_lon": 71.43365,
+        "ndvi": 0.2708,
+        "built_up_frac": 0.372,
+        "bare_ground_frac": 0.4684,
+        "water_frac": 0.0106,
+        "lst_celsius": 36.336,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 15.97,
+        "ndvi_deficit_pct": 12.5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4315,
+              51.115
+            ],
+            [
+              71.4358,
+              51.115
+            ],
+            [
+              71.4358,
+              51.1177
+            ],
+            [
+              71.4315,
+              51.1177
+            ],
+            [
+              71.4315,
+              51.115
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_00_06",
+      "properties": {
+        "grid_id": "AST_00_06",
+        "row": 0,
+        "col": 6,
+        "block_id": "BLK_0_2",
+        "crs": "EPSG:32642",
+        "min_x": 666800.0,
+        "min_y": 5665000.0,
+        "max_x": 667100.0,
+        "max_y": 5665300.0,
+        "center_lat": 51.11635,
+        "center_lon": 71.43795,
+        "ndvi": 0.1692,
+        "built_up_frac": 0.3648,
+        "bare_ground_frac": 0.5363,
+        "water_frac": 0.0058,
+        "lst_celsius": 38.159,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 30.56,
+        "ndvi_deficit_pct": 22.22
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4358,
+              51.115
+            ],
+            [
+              71.4401,
+              51.115
+            ],
+            [
+              71.4401,
+              51.1177
+            ],
+            [
+              71.4358,
+              51.1177
+            ],
+            [
+              71.4358,
+              51.115
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_00_07",
+      "properties": {
+        "grid_id": "AST_00_07",
+        "row": 0,
+        "col": 7,
+        "block_id": "BLK_0_2",
+        "crs": "EPSG:32642",
+        "min_x": 667100.0,
+        "min_y": 5665000.0,
+        "max_x": 667400.0,
+        "max_y": 5665300.0,
+        "center_lat": 51.11635,
+        "center_lon": 71.44225,
+        "ndvi": 0.1945,
+        "built_up_frac": 0.4079,
+        "bare_ground_frac": 0.4647,
+        "water_frac": 0.0205,
+        "lst_celsius": 37.519,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 23.61,
+        "ndvi_deficit_pct": 18.75
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4401,
+              51.115
+            ],
+            [
+              71.4444,
+              51.115
+            ],
+            [
+              71.4444,
+              51.1177
+            ],
+            [
+              71.4401,
+              51.1177
+            ],
+            [
+              71.4401,
+              51.115
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_00_08",
+      "properties": {
+        "grid_id": "AST_00_08",
+        "row": 0,
+        "col": 8,
+        "block_id": "BLK_0_2",
+        "crs": "EPSG:32642",
+        "min_x": 667400.0,
+        "min_y": 5665000.0,
+        "max_x": 667700.0,
+        "max_y": 5665300.0,
+        "center_lat": 51.11635,
+        "center_lon": 71.44655,
+        "ndvi": 0.1229,
+        "built_up_frac": 0.3317,
+        "bare_ground_frac": 0.55,
+        "water_frac": 0.0111,
+        "lst_celsius": 38.744,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 37.5,
+        "ndvi_deficit_pct": 29.17
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4444,
+              51.115
+            ],
+            [
+              71.4487,
+              51.115
+            ],
+            [
+              71.4487,
+              51.1177
+            ],
+            [
+              71.4444,
+              51.1177
+            ],
+            [
+              71.4444,
+              51.115
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_00_09",
+      "properties": {
+        "grid_id": "AST_00_09",
+        "row": 0,
+        "col": 9,
+        "block_id": "BLK_0_3",
+        "crs": "EPSG:32642",
+        "min_x": 667700.0,
+        "min_y": 5665000.0,
+        "max_x": 668000.0,
+        "max_y": 5665300.0,
+        "center_lat": 51.11635,
+        "center_lon": 71.45085,
+        "ndvi": 0.0686,
+        "built_up_frac": 0.3258,
+        "bare_ground_frac": 0.55,
+        "water_frac": 0.0143,
+        "lst_celsius": 39.125,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 46.53,
+        "ndvi_deficit_pct": 63.19
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4487,
+              51.115
+            ],
+            [
+              71.453,
+              51.115
+            ],
+            [
+              71.453,
+              51.1177
+            ],
+            [
+              71.4487,
+              51.1177
+            ],
+            [
+              71.4487,
+              51.115
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_00_10",
+      "properties": {
+        "grid_id": "AST_00_10",
+        "row": 0,
+        "col": 10,
+        "block_id": "BLK_0_3",
+        "crs": "EPSG:32642",
+        "min_x": 668000.0,
+        "min_y": 5665000.0,
+        "max_x": 668300.0,
+        "max_y": 5665300.0,
+        "center_lat": 51.11635,
+        "center_lon": 71.45515,
+        "ndvi": 0.0626,
+        "built_up_frac": 0.3435,
+        "bare_ground_frac": 0.55,
+        "water_frac": 0.025,
+        "lst_celsius": 39.284,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 49.31,
+        "ndvi_deficit_pct": 67.36
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.453,
+              51.115
+            ],
+            [
+              71.4573,
+              51.115
+            ],
+            [
+              71.4573,
+              51.1177
+            ],
+            [
+              71.453,
+              51.1177
+            ],
+            [
+              71.453,
+              51.115
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_00_11",
+      "properties": {
+        "grid_id": "AST_00_11",
+        "row": 0,
+        "col": 11,
+        "block_id": "BLK_0_3",
+        "crs": "EPSG:32642",
+        "min_x": 668300.0,
+        "min_y": 5665000.0,
+        "max_x": 668600.0,
+        "max_y": 5665300.0,
+        "center_lat": 51.11635,
+        "center_lon": 71.45945,
+        "ndvi": 0.1224,
+        "built_up_frac": 0.2263,
+        "bare_ground_frac": 0.55,
+        "water_frac": 0.0241,
+        "lst_celsius": 37.027,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 21.53,
+        "ndvi_deficit_pct": 29.86
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4573,
+              51.115
+            ],
+            [
+              71.4616,
+              51.115
+            ],
+            [
+              71.4616,
+              51.1177
+            ],
+            [
+              71.4573,
+              51.1177
+            ],
+            [
+              71.4573,
+              51.115
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_01_00",
+      "properties": {
+        "grid_id": "AST_01_00",
+        "row": 1,
+        "col": 0,
+        "block_id": "BLK_0_0",
+        "crs": "EPSG:32642",
+        "min_x": 665000.0,
+        "min_y": 5665300.0,
+        "max_x": 665300.0,
+        "max_y": 5665600.0,
+        "center_lat": 51.11905,
+        "center_lon": 71.41215,
+        "ndvi": 0.2445,
+        "built_up_frac": 0.3154,
+        "bare_ground_frac": 0.5459,
+        "water_frac": 0.0042,
+        "lst_celsius": 36.572,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 17.36,
+        "ndvi_deficit_pct": 15.28
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.41,
+              51.1177
+            ],
+            [
+              71.4143,
+              51.1177
+            ],
+            [
+              71.4143,
+              51.1204
+            ],
+            [
+              71.41,
+              51.1204
+            ],
+            [
+              71.41,
+              51.1177
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_01_01",
+      "properties": {
+        "grid_id": "AST_01_01",
+        "row": 1,
+        "col": 1,
+        "block_id": "BLK_0_0",
+        "crs": "EPSG:32642",
+        "min_x": 665300.0,
+        "min_y": 5665300.0,
+        "max_x": 665600.0,
+        "max_y": 5665600.0,
+        "center_lat": 51.11905,
+        "center_lon": 71.41645,
+        "ndvi": 0.2631,
+        "built_up_frac": 0.3205,
+        "bare_ground_frac": 0.5148,
+        "water_frac": 0.0199,
+        "lst_celsius": 35.953,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 13.89,
+        "ndvi_deficit_pct": 13.89
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4143,
+              51.1177
+            ],
+            [
+              71.4186,
+              51.1177
+            ],
+            [
+              71.4186,
+              51.1204
+            ],
+            [
+              71.4143,
+              51.1204
+            ],
+            [
+              71.4143,
+              51.1177
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_01_02",
+      "properties": {
+        "grid_id": "AST_01_02",
+        "row": 1,
+        "col": 2,
+        "block_id": "BLK_0_0",
+        "crs": "EPSG:32642",
+        "min_x": 665600.0,
+        "min_y": 5665300.0,
+        "max_x": 665900.0,
+        "max_y": 5665600.0,
+        "center_lat": 51.11905,
+        "center_lon": 71.42075,
+        "ndvi": 0.4233,
+        "built_up_frac": 0.3217,
+        "bare_ground_frac": 0.4285,
+        "water_frac": 0.0171,
+        "lst_celsius": 34.351,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 4.86,
+        "ndvi_deficit_pct": 3.47
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4186,
+              51.1177
+            ],
+            [
+              71.4229,
+              51.1177
+            ],
+            [
+              71.4229,
+              51.1204
+            ],
+            [
+              71.4186,
+              51.1204
+            ],
+            [
+              71.4186,
+              51.1177
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_01_03",
+      "properties": {
+        "grid_id": "AST_01_03",
+        "row": 1,
+        "col": 3,
+        "block_id": "BLK_0_1",
+        "crs": "EPSG:32642",
+        "min_x": 665900.0,
+        "min_y": 5665300.0,
+        "max_x": 666200.0,
+        "max_y": 5665600.0,
+        "center_lat": 51.11905,
+        "center_lon": 71.42505,
+        "ndvi": 0.4108,
+        "built_up_frac": 0.3462,
+        "bare_ground_frac": 0.4138,
+        "water_frac": 0.0141,
+        "lst_celsius": 33.893,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 2.08,
+        "ndvi_deficit_pct": 4.86
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4229,
+              51.1177
+            ],
+            [
+              71.4272,
+              51.1177
+            ],
+            [
+              71.4272,
+              51.1204
+            ],
+            [
+              71.4229,
+              51.1204
+            ],
+            [
+              71.4229,
+              51.1177
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_01_04",
+      "properties": {
+        "grid_id": "AST_01_04",
+        "row": 1,
+        "col": 4,
+        "block_id": "BLK_0_1",
+        "crs": "EPSG:32642",
+        "min_x": 666200.0,
+        "min_y": 5665300.0,
+        "max_x": 666500.0,
+        "max_y": 5665600.0,
+        "center_lat": 51.11905,
+        "center_lon": 71.42935,
+        "ndvi": 0.4393,
+        "built_up_frac": 0.4505,
+        "bare_ground_frac": 0.2912,
+        "water_frac": 0.0166,
+        "lst_celsius": 34.506,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 5.56,
+        "ndvi_deficit_pct": 2.08
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4272,
+              51.1177
+            ],
+            [
+              71.4315,
+              51.1177
+            ],
+            [
+              71.4315,
+              51.1204
+            ],
+            [
+              71.4272,
+              51.1204
+            ],
+            [
+              71.4272,
+              51.1177
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_01_05",
+      "properties": {
+        "grid_id": "AST_01_05",
+        "row": 1,
+        "col": 5,
+        "block_id": "BLK_0_1",
+        "crs": "EPSG:32642",
+        "min_x": 666500.0,
+        "min_y": 5665300.0,
+        "max_x": 666800.0,
+        "max_y": 5665600.0,
+        "center_lat": 51.11905,
+        "center_lon": 71.43365,
+        "ndvi": 0.3126,
+        "built_up_frac": 0.4493,
+        "bare_ground_frac": 0.3656,
+        "water_frac": 0.0131,
+        "lst_celsius": 36.103,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 14.58,
+        "ndvi_deficit_pct": 10.42
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4315,
+              51.1177
+            ],
+            [
+              71.4358,
+              51.1177
+            ],
+            [
+              71.4358,
+              51.1204
+            ],
+            [
+              71.4315,
+              51.1204
+            ],
+            [
+              71.4315,
+              51.1177
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_01_06",
+      "properties": {
+        "grid_id": "AST_01_06",
+        "row": 1,
+        "col": 6,
+        "block_id": "BLK_0_2",
+        "crs": "EPSG:32642",
+        "min_x": 666800.0,
+        "min_y": 5665300.0,
+        "max_x": 667100.0,
+        "max_y": 5665600.0,
+        "center_lat": 51.11905,
+        "center_lon": 71.43795,
+        "ndvi": 0.1244,
+        "built_up_frac": 0.4043,
+        "bare_ground_frac": 0.5203,
+        "water_frac": 0.007,
+        "lst_celsius": 39.163,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 47.22,
+        "ndvi_deficit_pct": 27.78
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4358,
+              51.1177
+            ],
+            [
+              71.4401,
+              51.1177
+            ],
+            [
+              71.4401,
+              51.1204
+            ],
+            [
+              71.4358,
+              51.1204
+            ],
+            [
+              71.4358,
+              51.1177
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_01_07",
+      "properties": {
+        "grid_id": "AST_01_07",
+        "row": 1,
+        "col": 7,
+        "block_id": "BLK_0_2",
+        "crs": "EPSG:32642",
+        "min_x": 667100.0,
+        "min_y": 5665300.0,
+        "max_x": 667400.0,
+        "max_y": 5665600.0,
+        "center_lat": 51.11905,
+        "center_lon": 71.44225,
+        "ndvi": 0.0816,
+        "built_up_frac": 0.4788,
+        "bare_ground_frac": 0.4564,
+        "water_frac": 0.0199,
+        "lst_celsius": 40.031,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 64.58,
+        "ndvi_deficit_pct": 55.56
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4401,
+              51.1177
+            ],
+            [
+              71.4444,
+              51.1177
+            ],
+            [
+              71.4444,
+              51.1204
+            ],
+            [
+              71.4401,
+              51.1204
+            ],
+            [
+              71.4401,
+              51.1177
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_01_08",
+      "properties": {
+        "grid_id": "AST_01_08",
+        "row": 1,
+        "col": 8,
+        "block_id": "BLK_0_2",
+        "crs": "EPSG:32642",
+        "min_x": 667400.0,
+        "min_y": 5665300.0,
+        "max_x": 667700.0,
+        "max_y": 5665600.0,
+        "center_lat": 51.11905,
+        "center_lon": 71.44655,
+        "ndvi": 0.0994,
+        "built_up_frac": 0.4783,
+        "bare_ground_frac": 0.4548,
+        "water_frac": 0.0122,
+        "lst_celsius": 39.468,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 52.78,
+        "ndvi_deficit_pct": 45.14
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4444,
+              51.1177
+            ],
+            [
+              71.4487,
+              51.1177
+            ],
+            [
+              71.4487,
+              51.1204
+            ],
+            [
+              71.4444,
+              51.1204
+            ],
+            [
+              71.4444,
+              51.1177
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_01_09",
+      "properties": {
+        "grid_id": "AST_01_09",
+        "row": 1,
+        "col": 9,
+        "block_id": "BLK_0_3",
+        "crs": "EPSG:32642",
+        "min_x": 667700.0,
+        "min_y": 5665300.0,
+        "max_x": 668000.0,
+        "max_y": 5665600.0,
+        "center_lat": 51.11905,
+        "center_lon": 71.45085,
+        "ndvi": 0.05,
+        "built_up_frac": 0.3763,
+        "bare_ground_frac": 0.55,
+        "water_frac": 0.0027,
+        "lst_celsius": 39.968,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 62.5,
+        "ndvi_deficit_pct": 87.15
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4487,
+              51.1177
+            ],
+            [
+              71.453,
+              51.1177
+            ],
+            [
+              71.453,
+              51.1204
+            ],
+            [
+              71.4487,
+              51.1204
+            ],
+            [
+              71.4487,
+              51.1177
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_01_10",
+      "properties": {
+        "grid_id": "AST_01_10",
+        "row": 1,
+        "col": 10,
+        "block_id": "BLK_0_3",
+        "crs": "EPSG:32642",
+        "min_x": 668000.0,
+        "min_y": 5665300.0,
+        "max_x": 668300.0,
+        "max_y": 5665600.0,
+        "center_lat": 51.11905,
+        "center_lon": 71.45515,
+        "ndvi": 0.1156,
+        "built_up_frac": 0.3217,
+        "bare_ground_frac": 0.55,
+        "water_frac": 0.015,
+        "lst_celsius": 38.385,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 32.64,
+        "ndvi_deficit_pct": 34.03
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.453,
+              51.1177
+            ],
+            [
+              71.4573,
+              51.1177
+            ],
+            [
+              71.4573,
+              51.1204
+            ],
+            [
+              71.453,
+              51.1204
+            ],
+            [
+              71.453,
+              51.1177
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_01_11",
+      "properties": {
+        "grid_id": "AST_01_11",
+        "row": 1,
+        "col": 11,
+        "block_id": "BLK_0_3",
+        "crs": "EPSG:32642",
+        "min_x": 668300.0,
+        "min_y": 5665300.0,
+        "max_x": 668600.0,
+        "max_y": 5665600.0,
+        "center_lat": 51.11905,
+        "center_lon": 71.45945,
+        "ndvi": 0.0913,
+        "built_up_frac": 0.3431,
+        "bare_ground_frac": 0.55,
+        "water_frac": 0.0114,
+        "lst_celsius": 38.731,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 36.81,
+        "ndvi_deficit_pct": 49.31
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4573,
+              51.1177
+            ],
+            [
+              71.4616,
+              51.1177
+            ],
+            [
+              71.4616,
+              51.1204
+            ],
+            [
+              71.4573,
+              51.1204
+            ],
+            [
+              71.4573,
+              51.1177
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_02_00",
+      "properties": {
+        "grid_id": "AST_02_00",
+        "row": 2,
+        "col": 0,
+        "block_id": "BLK_0_0",
+        "crs": "EPSG:32642",
+        "min_x": 665000.0,
+        "min_y": 5665600.0,
+        "max_x": 665300.0,
+        "max_y": 5665900.0,
+        "center_lat": 51.12175,
+        "center_lon": 71.41215,
+        "ndvi": 0.1737,
+        "built_up_frac": 0.1894,
+        "bare_ground_frac": 0.55,
+        "water_frac": 0.0026,
+        "lst_celsius": 35.584,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 11.11,
+        "ndvi_deficit_pct": 20.83
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.41,
+              51.1204
+            ],
+            [
+              71.4143,
+              51.1204
+            ],
+            [
+              71.4143,
+              51.1231
+            ],
+            [
+              71.41,
+              51.1231
+            ],
+            [
+              71.41,
+              51.1204
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_02_01",
+      "properties": {
+        "grid_id": "AST_02_01",
+        "row": 2,
+        "col": 1,
+        "block_id": "BLK_0_0",
+        "crs": "EPSG:32642",
+        "min_x": 665300.0,
+        "min_y": 5665600.0,
+        "max_x": 665600.0,
+        "max_y": 5665900.0,
+        "center_lat": 51.12175,
+        "center_lon": 71.41645,
+        "ndvi": 0.3312,
+        "built_up_frac": 0.3679,
+        "bare_ground_frac": 0.429,
+        "water_frac": 0.021,
+        "lst_celsius": 35.903,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 13.19,
+        "ndvi_deficit_pct": 9.03
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4143,
+              51.1204
+            ],
+            [
+              71.4186,
+              51.1204
+            ],
+            [
+              71.4186,
+              51.1231
+            ],
+            [
+              71.4143,
+              51.1231
+            ],
+            [
+              71.4143,
+              51.1204
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_02_02",
+      "properties": {
+        "grid_id": "AST_02_02",
+        "row": 2,
+        "col": 2,
+        "block_id": "BLK_0_0",
+        "crs": "EPSG:32642",
+        "min_x": 665600.0,
+        "min_y": 5665600.0,
+        "max_x": 665900.0,
+        "max_y": 5665900.0,
+        "center_lat": 51.12175,
+        "center_lon": 71.42075,
+        "ndvi": 0.4387,
+        "built_up_frac": 0.3847,
+        "bare_ground_frac": 0.3525,
+        "water_frac": 0.0215,
+        "lst_celsius": 33.643,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 1.39,
+        "ndvi_deficit_pct": 2.78
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4186,
+              51.1204
+            ],
+            [
+              71.4229,
+              51.1204
+            ],
+            [
+              71.4229,
+              51.1231
+            ],
+            [
+              71.4186,
+              51.1231
+            ],
+            [
+              71.4186,
+              51.1204
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_02_03",
+      "properties": {
+        "grid_id": "AST_02_03",
+        "row": 2,
+        "col": 3,
+        "block_id": "BLK_0_1",
+        "crs": "EPSG:32642",
+        "min_x": 665900.0,
+        "min_y": 5665600.0,
+        "max_x": 666200.0,
+        "max_y": 5665900.0,
+        "center_lat": 51.12175,
+        "center_lon": 71.42505,
+        "ndvi": 0.5587,
+        "built_up_frac": 0.4133,
+        "bare_ground_frac": 0.2524,
+        "water_frac": 0.0271,
+        "lst_celsius": 31.167,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 0.69,
+        "ndvi_deficit_pct": 0.69
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4229,
+              51.1204
+            ],
+            [
+              71.4272,
+              51.1204
+            ],
+            [
+              71.4272,
+              51.1231
+            ],
+            [
+              71.4229,
+              51.1231
+            ],
+            [
+              71.4229,
+              51.1204
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_02_04",
+      "properties": {
+        "grid_id": "AST_02_04",
+        "row": 2,
+        "col": 4,
+        "block_id": "BLK_0_1",
+        "crs": "EPSG:32642",
+        "min_x": 666200.0,
+        "min_y": 5665600.0,
+        "max_x": 666500.0,
+        "max_y": 5665900.0,
+        "center_lat": 51.12175,
+        "center_lon": 71.42935,
+        "ndvi": 0.4211,
+        "built_up_frac": 0.5531,
+        "bare_ground_frac": 0.1979,
+        "water_frac": 0.0174,
+        "lst_celsius": 34.35,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 4.17,
+        "ndvi_deficit_pct": 4.17
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4272,
+              51.1204
+            ],
+            [
+              71.4315,
+              51.1204
+            ],
+            [
+              71.4315,
+              51.1231
+            ],
+            [
+              71.4272,
+              51.1231
+            ],
+            [
+              71.4272,
+              51.1204
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_02_05",
+      "properties": {
+        "grid_id": "AST_02_05",
+        "row": 2,
+        "col": 5,
+        "block_id": "BLK_0_1",
+        "crs": "EPSG:32642",
+        "min_x": 666500.0,
+        "min_y": 5665600.0,
+        "max_x": 666800.0,
+        "max_y": 5665900.0,
+        "center_lat": 51.12175,
+        "center_lon": 71.43365,
+        "ndvi": 0.2982,
+        "built_up_frac": 0.5706,
+        "bare_ground_frac": 0.2438,
+        "water_frac": 0.0216,
+        "lst_celsius": 37.054,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 22.92,
+        "ndvi_deficit_pct": 11.11
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4315,
+              51.1204
+            ],
+            [
+              71.4358,
+              51.1204
+            ],
+            [
+              71.4358,
+              51.1231
+            ],
+            [
+              71.4315,
+              51.1231
+            ],
+            [
+              71.4315,
+              51.1204
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_02_06",
+      "properties": {
+        "grid_id": "AST_02_06",
+        "row": 2,
+        "col": 6,
+        "block_id": "BLK_0_2",
+        "crs": "EPSG:32642",
+        "min_x": 666800.0,
+        "min_y": 5665600.0,
+        "max_x": 667100.0,
+        "max_y": 5665900.0,
+        "center_lat": 51.12175,
+        "center_lon": 71.43795,
+        "ndvi": 0.1109,
+        "built_up_frac": 0.6764,
+        "bare_ground_frac": 0.2431,
+        "water_frac": 0.0195,
+        "lst_celsius": 40.902,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 75.69,
+        "ndvi_deficit_pct": 36.81
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4358,
+              51.1204
+            ],
+            [
+              71.4401,
+              51.1204
+            ],
+            [
+              71.4401,
+              51.1231
+            ],
+            [
+              71.4358,
+              51.1231
+            ],
+            [
+              71.4358,
+              51.1204
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_02_07",
+      "properties": {
+        "grid_id": "AST_02_07",
+        "row": 2,
+        "col": 7,
+        "block_id": "BLK_0_2",
+        "crs": "EPSG:32642",
+        "min_x": 667100.0,
+        "min_y": 5665600.0,
+        "max_x": 667400.0,
+        "max_y": 5665900.0,
+        "center_lat": 51.12175,
+        "center_lon": 71.44225,
+        "ndvi": 0.113,
+        "built_up_frac": 0.5795,
+        "bare_ground_frac": 0.3436,
+        "water_frac": 0.0148,
+        "lst_celsius": 40.356,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 70.83,
+        "ndvi_deficit_pct": 35.42
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4401,
+              51.1204
+            ],
+            [
+              71.4444,
+              51.1204
+            ],
+            [
+              71.4444,
+              51.1231
+            ],
+            [
+              71.4401,
+              51.1231
+            ],
+            [
+              71.4401,
+              51.1204
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_02_08",
+      "properties": {
+        "grid_id": "AST_02_08",
+        "row": 2,
+        "col": 8,
+        "block_id": "BLK_0_2",
+        "crs": "EPSG:32642",
+        "min_x": 667400.0,
+        "min_y": 5665600.0,
+        "max_x": 667700.0,
+        "max_y": 5665900.0,
+        "center_lat": 51.12175,
+        "center_lon": 71.44655,
+        "ndvi": 0.05,
+        "built_up_frac": 0.6148,
+        "bare_ground_frac": 0.3401,
+        "water_frac": 0.0176,
+        "lst_celsius": 41.014,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 77.08,
+        "ndvi_deficit_pct": 87.15
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4444,
+              51.1204
+            ],
+            [
+              71.4487,
+              51.1204
+            ],
+            [
+              71.4487,
+              51.1231
+            ],
+            [
+              71.4444,
+              51.1231
+            ],
+            [
+              71.4444,
+              51.1204
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_02_09",
+      "properties": {
+        "grid_id": "AST_02_09",
+        "row": 2,
+        "col": 9,
+        "block_id": "BLK_0_3",
+        "crs": "EPSG:32642",
+        "min_x": 667700.0,
+        "min_y": 5665600.0,
+        "max_x": 668000.0,
+        "max_y": 5665900.0,
+        "center_lat": 51.12175,
+        "center_lon": 71.45085,
+        "ndvi": 0.0923,
+        "built_up_frac": 0.4469,
+        "bare_ground_frac": 0.4919,
+        "water_frac": 0.0104,
+        "lst_celsius": 39.588,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 56.25,
+        "ndvi_deficit_pct": 47.92
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4487,
+              51.1204
+            ],
+            [
+              71.453,
+              51.1204
+            ],
+            [
+              71.453,
+              51.1231
+            ],
+            [
+              71.4487,
+              51.1231
+            ],
+            [
+              71.4487,
+              51.1204
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_02_10",
+      "properties": {
+        "grid_id": "AST_02_10",
+        "row": 2,
+        "col": 10,
+        "block_id": "BLK_0_3",
+        "crs": "EPSG:32642",
+        "min_x": 668000.0,
+        "min_y": 5665600.0,
+        "max_x": 668300.0,
+        "max_y": 5665900.0,
+        "center_lat": 51.12175,
+        "center_lon": 71.45515,
+        "ndvi": 0.0944,
+        "built_up_frac": 0.3178,
+        "bare_ground_frac": 0.55,
+        "water_frac": 0.0145,
+        "lst_celsius": 38.787,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 39.58,
+        "ndvi_deficit_pct": 46.53
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.453,
+              51.1204
+            ],
+            [
+              71.4573,
+              51.1204
+            ],
+            [
+              71.4573,
+              51.1231
+            ],
+            [
+              71.453,
+              51.1231
+            ],
+            [
+              71.453,
+              51.1204
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_02_11",
+      "properties": {
+        "grid_id": "AST_02_11",
+        "row": 2,
+        "col": 11,
+        "block_id": "BLK_0_3",
+        "crs": "EPSG:32642",
+        "min_x": 668300.0,
+        "min_y": 5665600.0,
+        "max_x": 668600.0,
+        "max_y": 5665900.0,
+        "center_lat": 51.12175,
+        "center_lon": 71.45945,
+        "ndvi": 0.1143,
+        "built_up_frac": 0.4637,
+        "bare_ground_frac": 0.4587,
+        "water_frac": 0.0147,
+        "lst_celsius": 38.956,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 43.75,
+        "ndvi_deficit_pct": 34.72
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4573,
+              51.1204
+            ],
+            [
+              71.4616,
+              51.1204
+            ],
+            [
+              71.4616,
+              51.1231
+            ],
+            [
+              71.4573,
+              51.1231
+            ],
+            [
+              71.4573,
+              51.1204
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_03_00",
+      "properties": {
+        "grid_id": "AST_03_00",
+        "row": 3,
+        "col": 0,
+        "block_id": "BLK_1_0",
+        "crs": "EPSG:32642",
+        "min_x": 665000.0,
+        "min_y": 5665900.0,
+        "max_x": 665300.0,
+        "max_y": 5666200.0,
+        "center_lat": 51.12445,
+        "center_lon": 71.41215,
+        "ndvi": 0.1709,
+        "built_up_frac": 0.1892,
+        "bare_ground_frac": 0.55,
+        "water_frac": 0.008,
+        "lst_celsius": 35.839,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 12.5,
+        "ndvi_deficit_pct": 21.53
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.41,
+              51.1231
+            ],
+            [
+              71.4143,
+              51.1231
+            ],
+            [
+              71.4143,
+              51.1258
+            ],
+            [
+              71.41,
+              51.1258
+            ],
+            [
+              71.41,
+              51.1231
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_03_01",
+      "properties": {
+        "grid_id": "AST_03_01",
+        "row": 3,
+        "col": 1,
+        "block_id": "BLK_1_0",
+        "crs": "EPSG:32642",
+        "min_x": 665300.0,
+        "min_y": 5665900.0,
+        "max_x": 665600.0,
+        "max_y": 5666200.0,
+        "center_lat": 51.12445,
+        "center_lon": 71.41645,
+        "ndvi": 0.3434,
+        "built_up_frac": 0.3464,
+        "bare_ground_frac": 0.4641,
+        "water_frac": 0.0006,
+        "lst_celsius": 35.32,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 8.33,
+        "ndvi_deficit_pct": 6.94
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4143,
+              51.1231
+            ],
+            [
+              71.4186,
+              51.1231
+            ],
+            [
+              71.4186,
+              51.1258
+            ],
+            [
+              71.4143,
+              51.1258
+            ],
+            [
+              71.4143,
+              51.1231
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_03_02",
+      "properties": {
+        "grid_id": "AST_03_02",
+        "row": 3,
+        "col": 2,
+        "block_id": "BLK_1_0",
+        "crs": "EPSG:32642",
+        "min_x": 665600.0,
+        "min_y": 5665900.0,
+        "max_x": 665900.0,
+        "max_y": 5666200.0,
+        "center_lat": 51.12445,
+        "center_lon": 71.42075,
+        "ndvi": 0.3389,
+        "built_up_frac": 0.4506,
+        "bare_ground_frac": 0.3464,
+        "water_frac": 0.0166,
+        "lst_celsius": 35.519,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 10.42,
+        "ndvi_deficit_pct": 8.33
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4186,
+              51.1231
+            ],
+            [
+              71.4229,
+              51.1231
+            ],
+            [
+              71.4229,
+              51.1258
+            ],
+            [
+              71.4186,
+              51.1258
+            ],
+            [
+              71.4186,
+              51.1231
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_03_03",
+      "properties": {
+        "grid_id": "AST_03_03",
+        "row": 3,
+        "col": 3,
+        "block_id": "BLK_1_1",
+        "crs": "EPSG:32642",
+        "min_x": 665900.0,
+        "min_y": 5665900.0,
+        "max_x": 666200.0,
+        "max_y": 5666200.0,
+        "center_lat": 51.12445,
+        "center_lon": 71.42505,
+        "ndvi": 0.4468,
+        "built_up_frac": 0.5364,
+        "bare_ground_frac": 0.196,
+        "water_frac": 0.0218,
+        "lst_celsius": 34.882,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 6.25,
+        "ndvi_deficit_pct": 1.39
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4229,
+              51.1231
+            ],
+            [
+              71.4272,
+              51.1231
+            ],
+            [
+              71.4272,
+              51.1258
+            ],
+            [
+              71.4229,
+              51.1258
+            ],
+            [
+              71.4229,
+              51.1231
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_03_04",
+      "properties": {
+        "grid_id": "AST_03_04",
+        "row": 3,
+        "col": 4,
+        "block_id": "BLK_1_1",
+        "crs": "EPSG:32642",
+        "min_x": 666200.0,
+        "min_y": 5665900.0,
+        "max_x": 666500.0,
+        "max_y": 5666200.0,
+        "center_lat": 51.12445,
+        "center_lon": 71.42935,
+        "ndvi": 0.3286,
+        "built_up_frac": 0.58,
+        "bare_ground_frac": 0.2324,
+        "water_frac": 0.0069,
+        "lst_celsius": 36.457,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 16.67,
+        "ndvi_deficit_pct": 9.72
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4272,
+              51.1231
+            ],
+            [
+              71.4315,
+              51.1231
+            ],
+            [
+              71.4315,
+              51.1258
+            ],
+            [
+              71.4272,
+              51.1258
+            ],
+            [
+              71.4272,
+              51.1231
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_03_05",
+      "properties": {
+        "grid_id": "AST_03_05",
+        "row": 3,
+        "col": 5,
+        "block_id": "BLK_1_1",
+        "crs": "EPSG:32642",
+        "min_x": 666500.0,
+        "min_y": 5665900.0,
+        "max_x": 666800.0,
+        "max_y": 5666200.0,
+        "center_lat": 51.12445,
+        "center_lon": 71.43365,
+        "ndvi": 0.2632,
+        "built_up_frac": 0.7863,
+        "bare_ground_frac": 0.0441,
+        "water_frac": 0.0249,
+        "lst_celsius": 38.494,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 34.03,
+        "ndvi_deficit_pct": 13.19
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4315,
+              51.1231
+            ],
+            [
+              71.4358,
+              51.1231
+            ],
+            [
+              71.4358,
+              51.1258
+            ],
+            [
+              71.4315,
+              51.1258
+            ],
+            [
+              71.4315,
+              51.1231
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_03_06",
+      "properties": {
+        "grid_id": "AST_03_06",
+        "row": 3,
+        "col": 6,
+        "block_id": "BLK_1_2",
+        "crs": "EPSG:32642",
+        "min_x": 666800.0,
+        "min_y": 5665900.0,
+        "max_x": 667100.0,
+        "max_y": 5666200.0,
+        "center_lat": 51.12445,
+        "center_lon": 71.43795,
+        "ndvi": 0.1045,
+        "built_up_frac": 0.7319,
+        "bare_ground_frac": 0.2019,
+        "water_frac": 0.0087,
+        "lst_celsius": 41.413,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 82.64,
+        "ndvi_deficit_pct": 41.67
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4358,
+              51.1231
+            ],
+            [
+              71.4401,
+              51.1231
+            ],
+            [
+              71.4401,
+              51.1258
+            ],
+            [
+              71.4358,
+              51.1258
+            ],
+            [
+              71.4358,
+              51.1231
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_03_07",
+      "properties": {
+        "grid_id": "AST_03_07",
+        "row": 3,
+        "col": 7,
+        "block_id": "BLK_1_2",
+        "crs": "EPSG:32642",
+        "min_x": 667100.0,
+        "min_y": 5665900.0,
+        "max_x": 667400.0,
+        "max_y": 5666200.0,
+        "center_lat": 51.12445,
+        "center_lon": 71.44225,
+        "ndvi": 0.05,
+        "built_up_frac": 0.6193,
+        "bare_ground_frac": 0.3483,
+        "water_frac": 0.0049,
+        "lst_celsius": 41.064,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 77.78,
+        "ndvi_deficit_pct": 87.15
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4401,
+              51.1231
+            ],
+            [
+              71.4444,
+              51.1231
+            ],
+            [
+              71.4444,
+              51.1258
+            ],
+            [
+              71.4401,
+              51.1258
+            ],
+            [
+              71.4401,
+              51.1231
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_03_08",
+      "properties": {
+        "grid_id": "AST_03_08",
+        "row": 3,
+        "col": 8,
+        "block_id": "BLK_1_2",
+        "crs": "EPSG:32642",
+        "min_x": 667400.0,
+        "min_y": 5665900.0,
+        "max_x": 667700.0,
+        "max_y": 5666200.0,
+        "center_lat": 51.12445,
+        "center_lon": 71.44655,
+        "ndvi": 0.1006,
+        "built_up_frac": 0.5333,
+        "bare_ground_frac": 0.3846,
+        "water_frac": 0.0268,
+        "lst_celsius": 40.013,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 63.89,
+        "ndvi_deficit_pct": 43.06
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4444,
+              51.1231
+            ],
+            [
+              71.4487,
+              51.1231
+            ],
+            [
+              71.4487,
+              51.1258
+            ],
+            [
+              71.4444,
+              51.1258
+            ],
+            [
+              71.4444,
+              51.1231
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_03_09",
+      "properties": {
+        "grid_id": "AST_03_09",
+        "row": 3,
+        "col": 9,
+        "block_id": "BLK_1_3",
+        "crs": "EPSG:32642",
+        "min_x": 667700.0,
+        "min_y": 5665900.0,
+        "max_x": 668000.0,
+        "max_y": 5666200.0,
+        "center_lat": 51.12445,
+        "center_lon": 71.45085,
+        "ndvi": 0.101,
+        "built_up_frac": 0.5325,
+        "bare_ground_frac": 0.3964,
+        "water_frac": 0.0156,
+        "lst_celsius": 40.164,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 66.67,
+        "ndvi_deficit_pct": 42.36
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4487,
+              51.1231
+            ],
+            [
+              71.453,
+              51.1231
+            ],
+            [
+              71.453,
+              51.1258
+            ],
+            [
+              71.4487,
+              51.1258
+            ],
+            [
+              71.4487,
+              51.1231
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_03_10",
+      "properties": {
+        "grid_id": "AST_03_10",
+        "row": 3,
+        "col": 10,
+        "block_id": "BLK_1_3",
+        "crs": "EPSG:32642",
+        "min_x": 668000.0,
+        "min_y": 5665900.0,
+        "max_x": 668300.0,
+        "max_y": 5666200.0,
+        "center_lat": 51.12445,
+        "center_lon": 71.45515,
+        "ndvi": 0.0851,
+        "built_up_frac": 0.4354,
+        "bare_ground_frac": 0.5066,
+        "water_frac": 0.0112,
+        "lst_celsius": 40.406,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 71.53,
+        "ndvi_deficit_pct": 52.78
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.453,
+              51.1231
+            ],
+            [
+              71.4573,
+              51.1231
+            ],
+            [
+              71.4573,
+              51.1258
+            ],
+            [
+              71.453,
+              51.1258
+            ],
+            [
+              71.453,
+              51.1231
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_03_11",
+      "properties": {
+        "grid_id": "AST_03_11",
+        "row": 3,
+        "col": 11,
+        "block_id": "BLK_1_3",
+        "crs": "EPSG:32642",
+        "min_x": 668300.0,
+        "min_y": 5665900.0,
+        "max_x": 668600.0,
+        "max_y": 5666200.0,
+        "center_lat": 51.12445,
+        "center_lon": 71.45945,
+        "ndvi": 0.05,
+        "built_up_frac": 0.3941,
+        "bare_ground_frac": 0.55,
+        "water_frac": 0.0281,
+        "lst_celsius": 40.519,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 72.22,
+        "ndvi_deficit_pct": 87.15
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4573,
+              51.1231
+            ],
+            [
+              71.4616,
+              51.1231
+            ],
+            [
+              71.4616,
+              51.1258
+            ],
+            [
+              71.4573,
+              51.1258
+            ],
+            [
+              71.4573,
+              51.1231
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_04_00",
+      "properties": {
+        "grid_id": "AST_04_00",
+        "row": 4,
+        "col": 0,
+        "block_id": "BLK_1_0",
+        "crs": "EPSG:32642",
+        "min_x": 665000.0,
+        "min_y": 5666200.0,
+        "max_x": 665300.0,
+        "max_y": 5666500.0,
+        "center_lat": 51.12715,
+        "center_lon": 71.41215,
+        "ndvi": 0.1461,
+        "built_up_frac": 0.4416,
+        "bare_ground_frac": 0.4735,
+        "water_frac": 0.0046,
+        "lst_celsius": 39.531,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 55.56,
+        "ndvi_deficit_pct": 22.92
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.41,
+              51.1258
+            ],
+            [
+              71.4143,
+              51.1258
+            ],
+            [
+              71.4143,
+              51.1285
+            ],
+            [
+              71.41,
+              51.1285
+            ],
+            [
+              71.41,
+              51.1258
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_04_01",
+      "properties": {
+        "grid_id": "AST_04_01",
+        "row": 4,
+        "col": 1,
+        "block_id": "BLK_1_0",
+        "crs": "EPSG:32642",
+        "min_x": 665300.0,
+        "min_y": 5666200.0,
+        "max_x": 665600.0,
+        "max_y": 5666500.0,
+        "center_lat": 51.12715,
+        "center_lon": 71.41645,
+        "ndvi": 0.2396,
+        "built_up_frac": 0.3479,
+        "bare_ground_frac": 0.511,
+        "water_frac": 0.0093,
+        "lst_celsius": 36.578,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 18.06,
+        "ndvi_deficit_pct": 15.97
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4143,
+              51.1258
+            ],
+            [
+              71.4186,
+              51.1258
+            ],
+            [
+              71.4186,
+              51.1285
+            ],
+            [
+              71.4143,
+              51.1285
+            ],
+            [
+              71.4143,
+              51.1258
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_04_02",
+      "properties": {
+        "grid_id": "AST_04_02",
+        "row": 4,
+        "col": 2,
+        "block_id": "BLK_1_0",
+        "crs": "EPSG:32642",
+        "min_x": 665600.0,
+        "min_y": 5666200.0,
+        "max_x": 665900.0,
+        "max_y": 5666500.0,
+        "center_lat": 51.12715,
+        "center_lon": 71.42075,
+        "ndvi": 0.2833,
+        "built_up_frac": 0.5028,
+        "bare_ground_frac": 0.3371,
+        "water_frac": 0.0043,
+        "lst_celsius": 37.717,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 27.08,
+        "ndvi_deficit_pct": 11.81
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4186,
+              51.1258
+            ],
+            [
+              71.4229,
+              51.1258
+            ],
+            [
+              71.4229,
+              51.1285
+            ],
+            [
+              71.4186,
+              51.1285
+            ],
+            [
+              71.4186,
+              51.1258
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_04_03",
+      "properties": {
+        "grid_id": "AST_04_03",
+        "row": 4,
+        "col": 3,
+        "block_id": "BLK_1_1",
+        "crs": "EPSG:32642",
+        "min_x": 665900.0,
+        "min_y": 5666200.0,
+        "max_x": 666200.0,
+        "max_y": 5666500.0,
+        "center_lat": 51.12715,
+        "center_lon": 71.42505,
+        "ndvi": 0.1995,
+        "built_up_frac": 0.6003,
+        "bare_ground_frac": 0.2696,
+        "water_frac": 0.0203,
+        "lst_celsius": 38.831,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 40.97,
+        "ndvi_deficit_pct": 18.06
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4229,
+              51.1258
+            ],
+            [
+              71.4272,
+              51.1258
+            ],
+            [
+              71.4272,
+              51.1285
+            ],
+            [
+              71.4229,
+              51.1285
+            ],
+            [
+              71.4229,
+              51.1258
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_04_04",
+      "properties": {
+        "grid_id": "AST_04_04",
+        "row": 4,
+        "col": 4,
+        "block_id": "BLK_1_1",
+        "crs": "EPSG:32642",
+        "min_x": 666200.0,
+        "min_y": 5666200.0,
+        "max_x": 666500.0,
+        "max_y": 5666500.0,
+        "center_lat": 51.12715,
+        "center_lon": 71.42935,
+        "ndvi": 0.19,
+        "built_up_frac": 0.6254,
+        "bare_ground_frac": 0.2527,
+        "water_frac": 0.0174,
+        "lst_celsius": 39.053,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 45.14,
+        "ndvi_deficit_pct": 19.44
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4272,
+              51.1258
+            ],
+            [
+              71.4315,
+              51.1258
+            ],
+            [
+              71.4315,
+              51.1285
+            ],
+            [
+              71.4272,
+              51.1285
+            ],
+            [
+              71.4272,
+              51.1258
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_04_05",
+      "properties": {
+        "grid_id": "AST_04_05",
+        "row": 4,
+        "col": 5,
+        "block_id": "BLK_1_1",
+        "crs": "EPSG:32642",
+        "min_x": 666500.0,
+        "min_y": 5666200.0,
+        "max_x": 666800.0,
+        "max_y": 5666500.0,
+        "center_lat": 51.12715,
+        "center_lon": 71.43365,
+        "ndvi": 0.1331,
+        "built_up_frac": 0.787,
+        "bare_ground_frac": 0.1176,
+        "water_frac": 0.0222,
+        "lst_celsius": 40.935,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 76.39,
+        "ndvi_deficit_pct": 26.39
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4315,
+              51.1258
+            ],
+            [
+              71.4358,
+              51.1258
+            ],
+            [
+              71.4358,
+              51.1285
+            ],
+            [
+              71.4315,
+              51.1285
+            ],
+            [
+              71.4315,
+              51.1258
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_04_06",
+      "properties": {
+        "grid_id": "AST_04_06",
+        "row": 4,
+        "col": 6,
+        "block_id": "BLK_1_2",
+        "crs": "EPSG:32642",
+        "min_x": 666800.0,
+        "min_y": 5666200.0,
+        "max_x": 667100.0,
+        "max_y": 5666500.0,
+        "center_lat": 51.12715,
+        "center_lon": 71.43795,
+        "ndvi": 0.0761,
+        "built_up_frac": 0.7325,
+        "bare_ground_frac": 0.211,
+        "water_frac": 0.0147,
+        "lst_celsius": 42.444,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 93.06,
+        "ndvi_deficit_pct": 57.29
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4358,
+              51.1258
+            ],
+            [
+              71.4401,
+              51.1258
+            ],
+            [
+              71.4401,
+              51.1285
+            ],
+            [
+              71.4358,
+              51.1285
+            ],
+            [
+              71.4358,
+              51.1258
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_04_07",
+      "properties": {
+        "grid_id": "AST_04_07",
+        "row": 4,
+        "col": 7,
+        "block_id": "BLK_1_2",
+        "crs": "EPSG:32642",
+        "min_x": 667100.0,
+        "min_y": 5666200.0,
+        "max_x": 667400.0,
+        "max_y": 5666500.0,
+        "center_lat": 51.12715,
+        "center_lon": 71.44225,
+        "ndvi": 0.05,
+        "built_up_frac": 0.7228,
+        "bare_ground_frac": 0.222,
+        "water_frac": 0.0277,
+        "lst_celsius": 42.165,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 89.58,
+        "ndvi_deficit_pct": 87.15
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4401,
+              51.1258
+            ],
+            [
+              71.4444,
+              51.1258
+            ],
+            [
+              71.4444,
+              51.1285
+            ],
+            [
+              71.4401,
+              51.1285
+            ],
+            [
+              71.4401,
+              51.1258
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_04_08",
+      "properties": {
+        "grid_id": "AST_04_08",
+        "row": 4,
+        "col": 8,
+        "block_id": "BLK_1_2",
+        "crs": "EPSG:32642",
+        "min_x": 667400.0,
+        "min_y": 5666200.0,
+        "max_x": 667700.0,
+        "max_y": 5666500.0,
+        "center_lat": 51.12715,
+        "center_lon": 71.44655,
+        "ndvi": 0.05,
+        "built_up_frac": 0.6866,
+        "bare_ground_frac": 0.2828,
+        "water_frac": 0.0032,
+        "lst_celsius": 42.206,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 92.01,
+        "ndvi_deficit_pct": 87.15
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4444,
+              51.1258
+            ],
+            [
+              71.4487,
+              51.1258
+            ],
+            [
+              71.4487,
+              51.1285
+            ],
+            [
+              71.4444,
+              51.1285
+            ],
+            [
+              71.4444,
+              51.1258
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_04_09",
+      "properties": {
+        "grid_id": "AST_04_09",
+        "row": 4,
+        "col": 9,
+        "block_id": "BLK_1_3",
+        "crs": "EPSG:32642",
+        "min_x": 667700.0,
+        "min_y": 5666200.0,
+        "max_x": 668000.0,
+        "max_y": 5666500.0,
+        "center_lat": 51.12715,
+        "center_lon": 71.45085,
+        "ndvi": 0.05,
+        "built_up_frac": 0.7459,
+        "bare_ground_frac": 0.2087,
+        "water_frac": 0.0179,
+        "lst_celsius": 42.206,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 92.01,
+        "ndvi_deficit_pct": 87.15
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4487,
+              51.1258
+            ],
+            [
+              71.453,
+              51.1258
+            ],
+            [
+              71.453,
+              51.1285
+            ],
+            [
+              71.4487,
+              51.1285
+            ],
+            [
+              71.4487,
+              51.1258
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_04_10",
+      "properties": {
+        "grid_id": "AST_04_10",
+        "row": 4,
+        "col": 10,
+        "block_id": "BLK_1_3",
+        "crs": "EPSG:32642",
+        "min_x": 668000.0,
+        "min_y": 5666200.0,
+        "max_x": 668300.0,
+        "max_y": 5666500.0,
+        "center_lat": 51.12715,
+        "center_lon": 71.45515,
+        "ndvi": 0.0694,
+        "built_up_frac": 0.4153,
+        "bare_ground_frac": 0.523,
+        "water_frac": 0.0235,
+        "lst_celsius": 40.218,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 67.36,
+        "ndvi_deficit_pct": 62.5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.453,
+              51.1258
+            ],
+            [
+              71.4573,
+              51.1258
+            ],
+            [
+              71.4573,
+              51.1285
+            ],
+            [
+              71.453,
+              51.1285
+            ],
+            [
+              71.453,
+              51.1258
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_04_11",
+      "properties": {
+        "grid_id": "AST_04_11",
+        "row": 4,
+        "col": 11,
+        "block_id": "BLK_1_3",
+        "crs": "EPSG:32642",
+        "min_x": 668300.0,
+        "min_y": 5666200.0,
+        "max_x": 668600.0,
+        "max_y": 5666500.0,
+        "center_lat": 51.12715,
+        "center_lon": 71.45945,
+        "ndvi": 0.05,
+        "built_up_frac": 0.3705,
+        "bare_ground_frac": 0.55,
+        "water_frac": 0.0239,
+        "lst_celsius": 39.454,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 52.08,
+        "ndvi_deficit_pct": 87.15
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4573,
+              51.1258
+            ],
+            [
+              71.4616,
+              51.1258
+            ],
+            [
+              71.4616,
+              51.1285
+            ],
+            [
+              71.4573,
+              51.1285
+            ],
+            [
+              71.4573,
+              51.1258
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_05_00",
+      "properties": {
+        "grid_id": "AST_05_00",
+        "row": 5,
+        "col": 0,
+        "block_id": "BLK_1_0",
+        "crs": "EPSG:32642",
+        "min_x": 665000.0,
+        "min_y": 5666500.0,
+        "max_x": 665300.0,
+        "max_y": 5666800.0,
+        "center_lat": 51.12985,
+        "center_lon": 71.41215,
+        "ndvi": 0.2134,
+        "built_up_frac": 0.2861,
+        "bare_ground_frac": 0.55,
+        "water_frac": 0.026,
+        "lst_celsius": 36.228,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 15.28,
+        "ndvi_deficit_pct": 17.36
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.41,
+              51.1285
+            ],
+            [
+              71.4143,
+              51.1285
+            ],
+            [
+              71.4143,
+              51.1312
+            ],
+            [
+              71.41,
+              51.1312
+            ],
+            [
+              71.41,
+              51.1285
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_05_01",
+      "properties": {
+        "grid_id": "AST_05_01",
+        "row": 5,
+        "col": 1,
+        "block_id": "BLK_1_0",
+        "crs": "EPSG:32642",
+        "min_x": 665300.0,
+        "min_y": 5666500.0,
+        "max_x": 665600.0,
+        "max_y": 5666800.0,
+        "center_lat": 51.12985,
+        "center_lon": 71.41645,
+        "ndvi": 0.067,
+        "built_up_frac": 0.379,
+        "bare_ground_frac": 0.55,
+        "water_frac": 0.0196,
+        "lst_celsius": 38.78,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 38.89,
+        "ndvi_deficit_pct": 63.89
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4143,
+              51.1285
+            ],
+            [
+              71.4186,
+              51.1285
+            ],
+            [
+              71.4186,
+              51.1312
+            ],
+            [
+              71.4143,
+              51.1312
+            ],
+            [
+              71.4143,
+              51.1285
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_05_02",
+      "properties": {
+        "grid_id": "AST_05_02",
+        "row": 5,
+        "col": 2,
+        "block_id": "BLK_1_0",
+        "crs": "EPSG:32642",
+        "min_x": 665600.0,
+        "min_y": 5666500.0,
+        "max_x": 665900.0,
+        "max_y": 5666800.0,
+        "center_lat": 51.12985,
+        "center_lon": 71.42075,
+        "ndvi": 0.1053,
+        "built_up_frac": 0.6548,
+        "bare_ground_frac": 0.2802,
+        "water_frac": 0.0071,
+        "lst_celsius": 41.746,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 84.72,
+        "ndvi_deficit_pct": 39.93
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4186,
+              51.1285
+            ],
+            [
+              71.4229,
+              51.1285
+            ],
+            [
+              71.4229,
+              51.1312
+            ],
+            [
+              71.4186,
+              51.1312
+            ],
+            [
+              71.4186,
+              51.1285
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_05_03",
+      "properties": {
+        "grid_id": "AST_05_03",
+        "row": 5,
+        "col": 3,
+        "block_id": "BLK_1_1",
+        "crs": "EPSG:32642",
+        "min_x": 665900.0,
+        "min_y": 5666500.0,
+        "max_x": 666200.0,
+        "max_y": 5666800.0,
+        "center_lat": 51.12985,
+        "center_lon": 71.42505,
+        "ndvi": 0.1255,
+        "built_up_frac": 0.7999,
+        "bare_ground_frac": 0.1291,
+        "water_frac": 0.002,
+        "lst_celsius": 41.766,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 85.42,
+        "ndvi_deficit_pct": 27.08
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4229,
+              51.1285
+            ],
+            [
+              71.4272,
+              51.1285
+            ],
+            [
+              71.4272,
+              51.1312
+            ],
+            [
+              71.4229,
+              51.1312
+            ],
+            [
+              71.4229,
+              51.1285
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_05_04",
+      "properties": {
+        "grid_id": "AST_05_04",
+        "row": 5,
+        "col": 4,
+        "block_id": "BLK_1_1",
+        "crs": "EPSG:32642",
+        "min_x": 666200.0,
+        "min_y": 5666500.0,
+        "max_x": 666500.0,
+        "max_y": 5666800.0,
+        "center_lat": 51.12985,
+        "center_lon": 71.42935,
+        "ndvi": 0.0915,
+        "built_up_frac": 0.8164,
+        "bare_ground_frac": 0.124,
+        "water_frac": 0.0093,
+        "lst_celsius": 42.566,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 95.83,
+        "ndvi_deficit_pct": 48.61
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4272,
+              51.1285
+            ],
+            [
+              71.4315,
+              51.1285
+            ],
+            [
+              71.4315,
+              51.1312
+            ],
+            [
+              71.4272,
+              51.1312
+            ],
+            [
+              71.4272,
+              51.1285
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_05_05",
+      "properties": {
+        "grid_id": "AST_05_05",
+        "row": 5,
+        "col": 5,
+        "block_id": "BLK_1_1",
+        "crs": "EPSG:32642",
+        "min_x": 666500.0,
+        "min_y": 5666500.0,
+        "max_x": 666800.0,
+        "max_y": 5666800.0,
+        "center_lat": 51.12985,
+        "center_lon": 71.43365,
+        "ndvi": 0.05,
+        "built_up_frac": 0.799,
+        "bare_ground_frac": 0.1649,
+        "water_frac": 0.0085,
+        "lst_celsius": 42.197,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 90.97,
+        "ndvi_deficit_pct": 87.15
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4315,
+              51.1285
+            ],
+            [
+              71.4358,
+              51.1285
+            ],
+            [
+              71.4358,
+              51.1312
+            ],
+            [
+              71.4315,
+              51.1312
+            ],
+            [
+              71.4315,
+              51.1285
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_05_06",
+      "properties": {
+        "grid_id": "AST_05_06",
+        "row": 5,
+        "col": 6,
+        "block_id": "BLK_1_2",
+        "crs": "EPSG:32642",
+        "min_x": 666800.0,
+        "min_y": 5666500.0,
+        "max_x": 667100.0,
+        "max_y": 5666800.0,
+        "center_lat": 51.12985,
+        "center_lon": 71.43795,
+        "ndvi": 0.05,
+        "built_up_frac": 0.7802,
+        "bare_ground_frac": 0.1906,
+        "water_frac": 0.0017,
+        "lst_celsius": 42.519,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 94.44,
+        "ndvi_deficit_pct": 87.15
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4358,
+              51.1285
+            ],
+            [
+              71.4401,
+              51.1285
+            ],
+            [
+              71.4401,
+              51.1312
+            ],
+            [
+              71.4358,
+              51.1312
+            ],
+            [
+              71.4358,
+              51.1285
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_05_07",
+      "properties": {
+        "grid_id": "AST_05_07",
+        "row": 5,
+        "col": 7,
+        "block_id": "BLK_1_2",
+        "crs": "EPSG:32642",
+        "min_x": 667100.0,
+        "min_y": 5666500.0,
+        "max_x": 667400.0,
+        "max_y": 5666800.0,
+        "center_lat": 51.12985,
+        "center_lon": 71.44225,
+        "ndvi": 0.05,
+        "built_up_frac": 0.8012,
+        "bare_ground_frac": 0.1509,
+        "water_frac": 0.0204,
+        "lst_celsius": 42.846,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 97.92,
+        "ndvi_deficit_pct": 87.15
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4401,
+              51.1285
+            ],
+            [
+              71.4444,
+              51.1285
+            ],
+            [
+              71.4444,
+              51.1312
+            ],
+            [
+              71.4401,
+              51.1312
+            ],
+            [
+              71.4401,
+              51.1285
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_05_08",
+      "properties": {
+        "grid_id": "AST_05_08",
+        "row": 5,
+        "col": 8,
+        "block_id": "BLK_1_2",
+        "crs": "EPSG:32642",
+        "min_x": 667400.0,
+        "min_y": 5666500.0,
+        "max_x": 667700.0,
+        "max_y": 5666800.0,
+        "center_lat": 51.12985,
+        "center_lon": 71.44655,
+        "ndvi": 0.05,
+        "built_up_frac": 0.7159,
+        "bare_ground_frac": 0.2304,
+        "water_frac": 0.0263,
+        "lst_celsius": 42.169,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 90.28,
+        "ndvi_deficit_pct": 87.15
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4444,
+              51.1285
+            ],
+            [
+              71.4487,
+              51.1285
+            ],
+            [
+              71.4487,
+              51.1312
+            ],
+            [
+              71.4444,
+              51.1312
+            ],
+            [
+              71.4444,
+              51.1285
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_05_09",
+      "properties": {
+        "grid_id": "AST_05_09",
+        "row": 5,
+        "col": 9,
+        "block_id": "BLK_1_3",
+        "crs": "EPSG:32642",
+        "min_x": 667700.0,
+        "min_y": 5666500.0,
+        "max_x": 668000.0,
+        "max_y": 5666800.0,
+        "center_lat": 51.12985,
+        "center_lon": 71.45085,
+        "ndvi": 0.0884,
+        "built_up_frac": 0.6197,
+        "bare_ground_frac": 0.3242,
+        "water_frac": 0.0075,
+        "lst_celsius": 41.131,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 80.56,
+        "ndvi_deficit_pct": 51.39
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4487,
+              51.1285
+            ],
+            [
+              71.453,
+              51.1285
+            ],
+            [
+              71.453,
+              51.1312
+            ],
+            [
+              71.4487,
+              51.1312
+            ],
+            [
+              71.4487,
+              51.1285
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_05_10",
+      "properties": {
+        "grid_id": "AST_05_10",
+        "row": 5,
+        "col": 10,
+        "block_id": "BLK_1_3",
+        "crs": "EPSG:32642",
+        "min_x": 668000.0,
+        "min_y": 5666500.0,
+        "max_x": 668300.0,
+        "max_y": 5666800.0,
+        "center_lat": 51.12985,
+        "center_lon": 71.45515,
+        "ndvi": 0.061,
+        "built_up_frac": 0.4812,
+        "bare_ground_frac": 0.474,
+        "water_frac": 0.0112,
+        "lst_celsius": 39.91,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 60.42,
+        "ndvi_deficit_pct": 69.44
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.453,
+              51.1285
+            ],
+            [
+              71.4573,
+              51.1285
+            ],
+            [
+              71.4573,
+              51.1312
+            ],
+            [
+              71.453,
+              51.1312
+            ],
+            [
+              71.453,
+              51.1285
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_05_11",
+      "properties": {
+        "grid_id": "AST_05_11",
+        "row": 5,
+        "col": 11,
+        "block_id": "BLK_1_3",
+        "crs": "EPSG:32642",
+        "min_x": 668300.0,
+        "min_y": 5666500.0,
+        "max_x": 668600.0,
+        "max_y": 5666800.0,
+        "center_lat": 51.12985,
+        "center_lon": 71.45945,
+        "ndvi": 0.0943,
+        "built_up_frac": 0.5031,
+        "bare_ground_frac": 0.4435,
+        "water_frac": 0.0016,
+        "lst_celsius": 39.359,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 50.0,
+        "ndvi_deficit_pct": 47.22
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4573,
+              51.1285
+            ],
+            [
+              71.4616,
+              51.1285
+            ],
+            [
+              71.4616,
+              51.1312
+            ],
+            [
+              71.4573,
+              51.1312
+            ],
+            [
+              71.4573,
+              51.1285
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_06_00",
+      "properties": {
+        "grid_id": "AST_06_00",
+        "row": 6,
+        "col": 0,
+        "block_id": "BLK_2_0",
+        "crs": "EPSG:32642",
+        "min_x": 665000.0,
+        "min_y": 5666800.0,
+        "max_x": 665300.0,
+        "max_y": 5667100.0,
+        "center_lat": 51.13255,
+        "center_lon": 71.41215,
+        "ndvi": 0.0616,
+        "built_up_frac": 0.4055,
+        "bare_ground_frac": 0.5335,
+        "water_frac": 0.0271,
+        "lst_celsius": 39.475,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 54.17,
+        "ndvi_deficit_pct": 68.06
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.41,
+              51.1312
+            ],
+            [
+              71.4143,
+              51.1312
+            ],
+            [
+              71.4143,
+              51.1339
+            ],
+            [
+              71.41,
+              51.1339
+            ],
+            [
+              71.41,
+              51.1312
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_06_01",
+      "properties": {
+        "grid_id": "AST_06_01",
+        "row": 6,
+        "col": 1,
+        "block_id": "BLK_2_0",
+        "crs": "EPSG:32642",
+        "min_x": 665300.0,
+        "min_y": 5666800.0,
+        "max_x": 665600.0,
+        "max_y": 5667100.0,
+        "center_lat": 51.13255,
+        "center_lon": 71.41645,
+        "ndvi": 0.0846,
+        "built_up_frac": 0.4474,
+        "bare_ground_frac": 0.4868,
+        "water_frac": 0.0193,
+        "lst_celsius": 39.66,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 57.29,
+        "ndvi_deficit_pct": 53.47
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4143,
+              51.1312
+            ],
+            [
+              71.4186,
+              51.1312
+            ],
+            [
+              71.4186,
+              51.1339
+            ],
+            [
+              71.4143,
+              51.1339
+            ],
+            [
+              71.4143,
+              51.1312
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_06_02",
+      "properties": {
+        "grid_id": "AST_06_02",
+        "row": 6,
+        "col": 2,
+        "block_id": "BLK_2_0",
+        "crs": "EPSG:32642",
+        "min_x": 665600.0,
+        "min_y": 5666800.0,
+        "max_x": 665900.0,
+        "max_y": 5667100.0,
+        "center_lat": 51.13255,
+        "center_lon": 71.42075,
+        "ndvi": 0.143,
+        "built_up_frac": 0.5119,
+        "bare_ground_frac": 0.3941,
+        "water_frac": 0.0154,
+        "lst_celsius": 38.1,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 29.86,
+        "ndvi_deficit_pct": 25.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4186,
+              51.1312
+            ],
+            [
+              71.4229,
+              51.1312
+            ],
+            [
+              71.4229,
+              51.1339
+            ],
+            [
+              71.4186,
+              51.1339
+            ],
+            [
+              71.4186,
+              51.1312
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_06_03",
+      "properties": {
+        "grid_id": "AST_06_03",
+        "row": 6,
+        "col": 3,
+        "block_id": "BLK_2_1",
+        "crs": "EPSG:32642",
+        "min_x": 665900.0,
+        "min_y": 5666800.0,
+        "max_x": 666200.0,
+        "max_y": 5667100.0,
+        "center_lat": 51.13255,
+        "center_lon": 71.42505,
+        "ndvi": 0.0761,
+        "built_up_frac": 0.6114,
+        "bare_ground_frac": 0.3276,
+        "water_frac": 0.0192,
+        "lst_celsius": 40.794,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 74.31,
+        "ndvi_deficit_pct": 57.29
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4229,
+              51.1312
+            ],
+            [
+              71.4272,
+              51.1312
+            ],
+            [
+              71.4272,
+              51.1339
+            ],
+            [
+              71.4229,
+              51.1339
+            ],
+            [
+              71.4229,
+              51.1312
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_06_04",
+      "properties": {
+        "grid_id": "AST_06_04",
+        "row": 6,
+        "col": 4,
+        "block_id": "BLK_2_1",
+        "crs": "EPSG:32642",
+        "min_x": 666200.0,
+        "min_y": 5666800.0,
+        "max_x": 666500.0,
+        "max_y": 5667100.0,
+        "center_lat": 51.13255,
+        "center_lon": 71.42935,
+        "ndvi": 0.1053,
+        "built_up_frac": 0.6073,
+        "bare_ground_frac": 0.3223,
+        "water_frac": 0.0125,
+        "lst_celsius": 39.846,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 59.72,
+        "ndvi_deficit_pct": 39.93
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4272,
+              51.1312
+            ],
+            [
+              71.4315,
+              51.1312
+            ],
+            [
+              71.4315,
+              51.1339
+            ],
+            [
+              71.4272,
+              51.1339
+            ],
+            [
+              71.4272,
+              51.1312
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_06_05",
+      "properties": {
+        "grid_id": "AST_06_05",
+        "row": 6,
+        "col": 5,
+        "block_id": "BLK_2_1",
+        "crs": "EPSG:32642",
+        "min_x": 666500.0,
+        "min_y": 5666800.0,
+        "max_x": 666800.0,
+        "max_y": 5667100.0,
+        "center_lat": 51.13255,
+        "center_lon": 71.43365,
+        "ndvi": 0.05,
+        "built_up_frac": 0.8248,
+        "bare_ground_frac": 0.1379,
+        "water_frac": 0.0098,
+        "lst_celsius": 42.505,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 93.75,
+        "ndvi_deficit_pct": 87.15
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4315,
+              51.1312
+            ],
+            [
+              71.4358,
+              51.1312
+            ],
+            [
+              71.4358,
+              51.1339
+            ],
+            [
+              71.4315,
+              51.1339
+            ],
+            [
+              71.4315,
+              51.1312
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_06_06",
+      "properties": {
+        "grid_id": "AST_06_06",
+        "row": 6,
+        "col": 6,
+        "block_id": "BLK_2_2",
+        "crs": "EPSG:32642",
+        "min_x": 666800.0,
+        "min_y": 5666800.0,
+        "max_x": 667100.0,
+        "max_y": 5667100.0,
+        "center_lat": 51.13255,
+        "center_lon": 71.43795,
+        "ndvi": 0.05,
+        "built_up_frac": 0.7744,
+        "bare_ground_frac": 0.1696,
+        "water_frac": 0.0285,
+        "lst_celsius": 43.184,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 100.0,
+        "ndvi_deficit_pct": 87.15
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4358,
+              51.1312
+            ],
+            [
+              71.4401,
+              51.1312
+            ],
+            [
+              71.4401,
+              51.1339
+            ],
+            [
+              71.4358,
+              51.1339
+            ],
+            [
+              71.4358,
+              51.1312
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_06_07",
+      "properties": {
+        "grid_id": "AST_06_07",
+        "row": 6,
+        "col": 7,
+        "block_id": "BLK_2_2",
+        "crs": "EPSG:32642",
+        "min_x": 667100.0,
+        "min_y": 5666800.0,
+        "max_x": 667400.0,
+        "max_y": 5667100.0,
+        "center_lat": 51.13255,
+        "center_lon": 71.44225,
+        "ndvi": 0.0601,
+        "built_up_frac": 0.8436,
+        "bare_ground_frac": 0.1073,
+        "water_frac": 0.0161,
+        "lst_celsius": 43.057,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 99.31,
+        "ndvi_deficit_pct": 70.14
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4401,
+              51.1312
+            ],
+            [
+              71.4444,
+              51.1312
+            ],
+            [
+              71.4444,
+              51.1339
+            ],
+            [
+              71.4401,
+              51.1339
+            ],
+            [
+              71.4401,
+              51.1312
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_06_08",
+      "properties": {
+        "grid_id": "AST_06_08",
+        "row": 6,
+        "col": 8,
+        "block_id": "BLK_2_2",
+        "crs": "EPSG:32642",
+        "min_x": 667400.0,
+        "min_y": 5666800.0,
+        "max_x": 667700.0,
+        "max_y": 5667100.0,
+        "center_lat": 51.13255,
+        "center_lon": 71.44655,
+        "ndvi": 0.05,
+        "built_up_frac": 0.7624,
+        "bare_ground_frac": 0.1942,
+        "water_frac": 0.016,
+        "lst_celsius": 42.159,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 88.89,
+        "ndvi_deficit_pct": 87.15
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4444,
+              51.1312
+            ],
+            [
+              71.4487,
+              51.1312
+            ],
+            [
+              71.4487,
+              51.1339
+            ],
+            [
+              71.4444,
+              51.1339
+            ],
+            [
+              71.4444,
+              51.1312
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_06_09",
+      "properties": {
+        "grid_id": "AST_06_09",
+        "row": 6,
+        "col": 9,
+        "block_id": "BLK_2_3",
+        "crs": "EPSG:32642",
+        "min_x": 667700.0,
+        "min_y": 5666800.0,
+        "max_x": 668000.0,
+        "max_y": 5667100.0,
+        "center_lat": 51.13255,
+        "center_lon": 71.45085,
+        "ndvi": 0.0565,
+        "built_up_frac": 0.6849,
+        "bare_ground_frac": 0.2779,
+        "water_frac": 0.0061,
+        "lst_celsius": 41.863,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 86.11,
+        "ndvi_deficit_pct": 71.53
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4487,
+              51.1312
+            ],
+            [
+              71.453,
+              51.1312
+            ],
+            [
+              71.453,
+              51.1339
+            ],
+            [
+              71.4487,
+              51.1339
+            ],
+            [
+              71.4487,
+              51.1312
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_06_10",
+      "properties": {
+        "grid_id": "AST_06_10",
+        "row": 6,
+        "col": 10,
+        "block_id": "BLK_2_3",
+        "crs": "EPSG:32642",
+        "min_x": 668000.0,
+        "min_y": 5666800.0,
+        "max_x": 668300.0,
+        "max_y": 5667100.0,
+        "center_lat": 51.13255,
+        "center_lon": 71.45515,
+        "ndvi": 0.1233,
+        "built_up_frac": 0.5973,
+        "bare_ground_frac": 0.332,
+        "water_frac": 0.0029,
+        "lst_celsius": 40.62,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 72.92,
+        "ndvi_deficit_pct": 28.47
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.453,
+              51.1312
+            ],
+            [
+              71.4573,
+              51.1312
+            ],
+            [
+              71.4573,
+              51.1339
+            ],
+            [
+              71.453,
+              51.1339
+            ],
+            [
+              71.453,
+              51.1312
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_06_11",
+      "properties": {
+        "grid_id": "AST_06_11",
+        "row": 6,
+        "col": 11,
+        "block_id": "BLK_2_3",
+        "crs": "EPSG:32642",
+        "min_x": 668300.0,
+        "min_y": 5666800.0,
+        "max_x": 668600.0,
+        "max_y": 5667100.0,
+        "center_lat": 51.13255,
+        "center_lon": 71.45945,
+        "ndvi": 0.05,
+        "built_up_frac": 0.3373,
+        "bare_ground_frac": 0.55,
+        "water_frac": 0.0041,
+        "lst_celsius": 39.044,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 44.44,
+        "ndvi_deficit_pct": 87.15
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4573,
+              51.1312
+            ],
+            [
+              71.4616,
+              51.1312
+            ],
+            [
+              71.4616,
+              51.1339
+            ],
+            [
+              71.4573,
+              51.1339
+            ],
+            [
+              71.4573,
+              51.1312
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_07_00",
+      "properties": {
+        "grid_id": "AST_07_00",
+        "row": 7,
+        "col": 0,
+        "block_id": "BLK_2_0",
+        "crs": "EPSG:32642",
+        "min_x": 665000.0,
+        "min_y": 5667100.0,
+        "max_x": 665300.0,
+        "max_y": 5667400.0,
+        "center_lat": 51.13525,
+        "center_lon": 71.41215,
+        "ndvi": 0.0737,
+        "built_up_frac": 0.4288,
+        "bare_ground_frac": 0.5072,
+        "water_frac": 0.0235,
+        "lst_celsius": 39.245,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 47.92,
+        "ndvi_deficit_pct": 59.03
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.41,
+              51.1339
+            ],
+            [
+              71.4143,
+              51.1339
+            ],
+            [
+              71.4143,
+              51.1366
+            ],
+            [
+              71.41,
+              51.1366
+            ],
+            [
+              71.41,
+              51.1339
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_07_01",
+      "properties": {
+        "grid_id": "AST_07_01",
+        "row": 7,
+        "col": 1,
+        "block_id": "BLK_2_0",
+        "crs": "EPSG:32642",
+        "min_x": 665300.0,
+        "min_y": 5667100.0,
+        "max_x": 665600.0,
+        "max_y": 5667400.0,
+        "center_lat": 51.13525,
+        "center_lon": 71.41645,
+        "ndvi": 0.058,
+        "built_up_frac": 0.4162,
+        "bare_ground_frac": 0.5342,
+        "water_frac": 0.0177,
+        "lst_celsius": 40.071,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 65.97,
+        "ndvi_deficit_pct": 70.83
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4143,
+              51.1339
+            ],
+            [
+              71.4186,
+              51.1339
+            ],
+            [
+              71.4186,
+              51.1366
+            ],
+            [
+              71.4143,
+              51.1366
+            ],
+            [
+              71.4143,
+              51.1339
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_07_02",
+      "properties": {
+        "grid_id": "AST_07_02",
+        "row": 7,
+        "col": 2,
+        "block_id": "BLK_2_0",
+        "crs": "EPSG:32642",
+        "min_x": 665600.0,
+        "min_y": 5667100.0,
+        "max_x": 665900.0,
+        "max_y": 5667400.0,
+        "center_lat": 51.13525,
+        "center_lon": 71.42075,
+        "ndvi": 0.05,
+        "built_up_frac": 0.5724,
+        "bare_ground_frac": 0.0329,
+        "water_frac": 0.3672,
+        "lst_celsius": 37.045,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 22.22,
+        "ndvi_deficit_pct": 87.15
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4186,
+              51.1339
+            ],
+            [
+              71.4229,
+              51.1339
+            ],
+            [
+              71.4229,
+              51.1366
+            ],
+            [
+              71.4186,
+              51.1366
+            ],
+            [
+              71.4186,
+              51.1339
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_07_03",
+      "properties": {
+        "grid_id": "AST_07_03",
+        "row": 7,
+        "col": 3,
+        "block_id": "BLK_2_1",
+        "crs": "EPSG:32642",
+        "min_x": 665900.0,
+        "min_y": 5667100.0,
+        "max_x": 666200.0,
+        "max_y": 5667400.0,
+        "center_lat": 51.13525,
+        "center_lon": 71.42505,
+        "ndvi": 0.1074,
+        "built_up_frac": 0.5992,
+        "bare_ground_frac": 0.02,
+        "water_frac": 0.374,
+        "lst_celsius": 35.4,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 9.03,
+        "ndvi_deficit_pct": 38.89
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4229,
+              51.1339
+            ],
+            [
+              71.4272,
+              51.1339
+            ],
+            [
+              71.4272,
+              51.1366
+            ],
+            [
+              71.4229,
+              51.1366
+            ],
+            [
+              71.4229,
+              51.1339
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_07_04",
+      "properties": {
+        "grid_id": "AST_07_04",
+        "row": 7,
+        "col": 4,
+        "block_id": "BLK_2_1",
+        "crs": "EPSG:32642",
+        "min_x": 666200.0,
+        "min_y": 5667100.0,
+        "max_x": 666500.0,
+        "max_y": 5667400.0,
+        "center_lat": 51.13525,
+        "center_lon": 71.42935,
+        "ndvi": 0.05,
+        "built_up_frac": 0.6405,
+        "bare_ground_frac": 0.02,
+        "water_frac": 0.3536,
+        "lst_celsius": 38.412,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 33.33,
+        "ndvi_deficit_pct": 87.15
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4272,
+              51.1339
+            ],
+            [
+              71.4315,
+              51.1339
+            ],
+            [
+              71.4315,
+              51.1366
+            ],
+            [
+              71.4272,
+              51.1366
+            ],
+            [
+              71.4272,
+              51.1339
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_07_05",
+      "properties": {
+        "grid_id": "AST_07_05",
+        "row": 7,
+        "col": 5,
+        "block_id": "BLK_2_1",
+        "crs": "EPSG:32642",
+        "min_x": 666500.0,
+        "min_y": 5667100.0,
+        "max_x": 666800.0,
+        "max_y": 5667400.0,
+        "center_lat": 51.13525,
+        "center_lon": 71.43365,
+        "ndvi": 0.05,
+        "built_up_frac": 0.7542,
+        "bare_ground_frac": 0.2058,
+        "water_frac": 0.0126,
+        "lst_celsius": 42.823,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 96.53,
+        "ndvi_deficit_pct": 87.15
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4315,
+              51.1339
+            ],
+            [
+              71.4358,
+              51.1339
+            ],
+            [
+              71.4358,
+              51.1366
+            ],
+            [
+              71.4315,
+              51.1366
+            ],
+            [
+              71.4315,
+              51.1339
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_07_06",
+      "properties": {
+        "grid_id": "AST_07_06",
+        "row": 7,
+        "col": 6,
+        "block_id": "BLK_2_2",
+        "crs": "EPSG:32642",
+        "min_x": 666800.0,
+        "min_y": 5667100.0,
+        "max_x": 667100.0,
+        "max_y": 5667400.0,
+        "center_lat": 51.13525,
+        "center_lon": 71.43795,
+        "ndvi": 0.05,
+        "built_up_frac": 0.8162,
+        "bare_ground_frac": 0.1293,
+        "water_frac": 0.027,
+        "lst_celsius": 42.834,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 97.22,
+        "ndvi_deficit_pct": 87.15
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4358,
+              51.1339
+            ],
+            [
+              71.4401,
+              51.1339
+            ],
+            [
+              71.4401,
+              51.1366
+            ],
+            [
+              71.4358,
+              51.1366
+            ],
+            [
+              71.4358,
+              51.1339
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_07_07",
+      "properties": {
+        "grid_id": "AST_07_07",
+        "row": 7,
+        "col": 7,
+        "block_id": "BLK_2_2",
+        "crs": "EPSG:32642",
+        "min_x": 667100.0,
+        "min_y": 5667100.0,
+        "max_x": 667400.0,
+        "max_y": 5667400.0,
+        "center_lat": 51.13525,
+        "center_lon": 71.44225,
+        "ndvi": 0.05,
+        "built_up_frac": 0.6803,
+        "bare_ground_frac": 0.2828,
+        "water_frac": 0.0094,
+        "lst_celsius": 42.156,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 88.19,
+        "ndvi_deficit_pct": 87.15
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4401,
+              51.1339
+            ],
+            [
+              71.4444,
+              51.1339
+            ],
+            [
+              71.4444,
+              51.1366
+            ],
+            [
+              71.4401,
+              51.1366
+            ],
+            [
+              71.4401,
+              51.1339
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_07_08",
+      "properties": {
+        "grid_id": "AST_07_08",
+        "row": 7,
+        "col": 8,
+        "block_id": "BLK_2_2",
+        "crs": "EPSG:32642",
+        "min_x": 667400.0,
+        "min_y": 5667100.0,
+        "max_x": 667700.0,
+        "max_y": 5667400.0,
+        "center_lat": 51.13525,
+        "center_lon": 71.44655,
+        "ndvi": 0.05,
+        "built_up_frac": 0.736,
+        "bare_ground_frac": 0.2234,
+        "water_frac": 0.0131,
+        "lst_celsius": 42.991,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 98.61,
+        "ndvi_deficit_pct": 87.15
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4444,
+              51.1339
+            ],
+            [
+              71.4487,
+              51.1339
+            ],
+            [
+              71.4487,
+              51.1366
+            ],
+            [
+              71.4444,
+              51.1366
+            ],
+            [
+              71.4444,
+              51.1339
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_07_09",
+      "properties": {
+        "grid_id": "AST_07_09",
+        "row": 7,
+        "col": 9,
+        "block_id": "BLK_2_3",
+        "crs": "EPSG:32642",
+        "min_x": 667700.0,
+        "min_y": 5667100.0,
+        "max_x": 668000.0,
+        "max_y": 5667400.0,
+        "center_lat": 51.13525,
+        "center_lon": 71.45085,
+        "ndvi": 0.05,
+        "built_up_frac": 0.5502,
+        "bare_ground_frac": 0.3942,
+        "water_frac": 0.0281,
+        "lst_celsius": 41.238,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 81.94,
+        "ndvi_deficit_pct": 87.15
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4487,
+              51.1339
+            ],
+            [
+              71.453,
+              51.1339
+            ],
+            [
+              71.453,
+              51.1366
+            ],
+            [
+              71.4487,
+              51.1366
+            ],
+            [
+              71.4487,
+              51.1339
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_07_10",
+      "properties": {
+        "grid_id": "AST_07_10",
+        "row": 7,
+        "col": 10,
+        "block_id": "BLK_2_3",
+        "crs": "EPSG:32642",
+        "min_x": 668000.0,
+        "min_y": 5667100.0,
+        "max_x": 668300.0,
+        "max_y": 5667400.0,
+        "center_lat": 51.13525,
+        "center_lon": 71.45515,
+        "ndvi": 0.0909,
+        "built_up_frac": 0.5038,
+        "bare_ground_frac": 0.4166,
+        "water_frac": 0.0296,
+        "lst_celsius": 40.242,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 68.06,
+        "ndvi_deficit_pct": 50.0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.453,
+              51.1339
+            ],
+            [
+              71.4573,
+              51.1339
+            ],
+            [
+              71.4573,
+              51.1366
+            ],
+            [
+              71.453,
+              51.1366
+            ],
+            [
+              71.453,
+              51.1339
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_07_11",
+      "properties": {
+        "grid_id": "AST_07_11",
+        "row": 7,
+        "col": 11,
+        "block_id": "BLK_2_3",
+        "crs": "EPSG:32642",
+        "min_x": 668300.0,
+        "min_y": 5667100.0,
+        "max_x": 668600.0,
+        "max_y": 5667400.0,
+        "center_lat": 51.13525,
+        "center_lon": 71.45945,
+        "ndvi": 0.0713,
+        "built_up_frac": 0.4475,
+        "bare_ground_frac": 0.4877,
+        "water_frac": 0.0255,
+        "lst_celsius": 38.94,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 43.06,
+        "ndvi_deficit_pct": 60.42
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4573,
+              51.1339
+            ],
+            [
+              71.4616,
+              51.1339
+            ],
+            [
+              71.4616,
+              51.1366
+            ],
+            [
+              71.4573,
+              51.1366
+            ],
+            [
+              71.4573,
+              51.1339
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_08_00",
+      "properties": {
+        "grid_id": "AST_08_00",
+        "row": 8,
+        "col": 0,
+        "block_id": "BLK_2_0",
+        "crs": "EPSG:32642",
+        "min_x": 665000.0,
+        "min_y": 5667400.0,
+        "max_x": 665300.0,
+        "max_y": 5667700.0,
+        "center_lat": 51.13795,
+        "center_lon": 71.41215,
+        "ndvi": 0.1094,
+        "built_up_frac": 0.4134,
+        "bare_ground_frac": 0.5059,
+        "water_frac": 0.0206,
+        "lst_celsius": 39.66,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 57.29,
+        "ndvi_deficit_pct": 37.5
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.41,
+              51.1366
+            ],
+            [
+              71.4143,
+              51.1366
+            ],
+            [
+              71.4143,
+              51.1393
+            ],
+            [
+              71.41,
+              51.1393
+            ],
+            [
+              71.41,
+              51.1366
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_08_01",
+      "properties": {
+        "grid_id": "AST_08_01",
+        "row": 8,
+        "col": 1,
+        "block_id": "BLK_2_0",
+        "crs": "EPSG:32642",
+        "min_x": 665300.0,
+        "min_y": 5667400.0,
+        "max_x": 665600.0,
+        "max_y": 5667700.0,
+        "center_lat": 51.13795,
+        "center_lon": 71.41645,
+        "ndvi": 0.05,
+        "built_up_frac": 0.287,
+        "bare_ground_frac": 0.55,
+        "water_frac": 0.0089,
+        "lst_celsius": 38.291,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 31.94,
+        "ndvi_deficit_pct": 87.15
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4143,
+              51.1366
+            ],
+            [
+              71.4186,
+              51.1366
+            ],
+            [
+              71.4186,
+              51.1393
+            ],
+            [
+              71.4143,
+              51.1393
+            ],
+            [
+              71.4143,
+              51.1366
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_08_02",
+      "properties": {
+        "grid_id": "AST_08_02",
+        "row": 8,
+        "col": 2,
+        "block_id": "BLK_2_0",
+        "crs": "EPSG:32642",
+        "min_x": 665600.0,
+        "min_y": 5667400.0,
+        "max_x": 665900.0,
+        "max_y": 5667700.0,
+        "center_lat": 51.13795,
+        "center_lon": 71.42075,
+        "ndvi": 0.0803,
+        "built_up_frac": 0.4865,
+        "bare_ground_frac": 0.0918,
+        "water_frac": 0.3776,
+        "lst_celsius": 35.069,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 7.64,
+        "ndvi_deficit_pct": 56.25
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4186,
+              51.1366
+            ],
+            [
+              71.4229,
+              51.1366
+            ],
+            [
+              71.4229,
+              51.1393
+            ],
+            [
+              71.4186,
+              51.1393
+            ],
+            [
+              71.4186,
+              51.1366
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_08_03",
+      "properties": {
+        "grid_id": "AST_08_03",
+        "row": 8,
+        "col": 3,
+        "block_id": "BLK_2_1",
+        "crs": "EPSG:32642",
+        "min_x": 665900.0,
+        "min_y": 5667400.0,
+        "max_x": 666200.0,
+        "max_y": 5667700.0,
+        "center_lat": 51.13795,
+        "center_lon": 71.42505,
+        "ndvi": 0.05,
+        "built_up_frac": 0.401,
+        "bare_ground_frac": 0.1951,
+        "water_frac": 0.3764,
+        "lst_celsius": 35.818,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 11.81,
+        "ndvi_deficit_pct": 87.15
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4229,
+              51.1366
+            ],
+            [
+              71.4272,
+              51.1366
+            ],
+            [
+              71.4272,
+              51.1393
+            ],
+            [
+              71.4229,
+              51.1393
+            ],
+            [
+              71.4229,
+              51.1366
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_08_04",
+      "properties": {
+        "grid_id": "AST_08_04",
+        "row": 8,
+        "col": 4,
+        "block_id": "BLK_2_1",
+        "crs": "EPSG:32642",
+        "min_x": 666200.0,
+        "min_y": 5667400.0,
+        "max_x": 666500.0,
+        "max_y": 5667700.0,
+        "center_lat": 51.13795,
+        "center_lon": 71.42935,
+        "ndvi": 0.05,
+        "built_up_frac": 0.6521,
+        "bare_ground_frac": 0.02,
+        "water_frac": 0.38,
+        "lst_celsius": 37.757,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 27.78,
+        "ndvi_deficit_pct": 87.15
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4272,
+              51.1366
+            ],
+            [
+              71.4315,
+              51.1366
+            ],
+            [
+              71.4315,
+              51.1393
+            ],
+            [
+              71.4272,
+              51.1393
+            ],
+            [
+              71.4272,
+              51.1366
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_08_05",
+      "properties": {
+        "grid_id": "AST_08_05",
+        "row": 8,
+        "col": 5,
+        "block_id": "BLK_2_1",
+        "crs": "EPSG:32642",
+        "min_x": 666500.0,
+        "min_y": 5667400.0,
+        "max_x": 666800.0,
+        "max_y": 5667700.0,
+        "center_lat": 51.13795,
+        "center_lon": 71.43365,
+        "ndvi": 0.05,
+        "built_up_frac": 0.7042,
+        "bare_ground_frac": 0.2414,
+        "water_frac": 0.0269,
+        "lst_celsius": 41.62,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 84.03,
+        "ndvi_deficit_pct": 87.15
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4315,
+              51.1366
+            ],
+            [
+              71.4358,
+              51.1366
+            ],
+            [
+              71.4358,
+              51.1393
+            ],
+            [
+              71.4315,
+              51.1393
+            ],
+            [
+              71.4315,
+              51.1366
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_08_06",
+      "properties": {
+        "grid_id": "AST_08_06",
+        "row": 8,
+        "col": 6,
+        "block_id": "BLK_2_2",
+        "crs": "EPSG:32642",
+        "min_x": 666800.0,
+        "min_y": 5667400.0,
+        "max_x": 667100.0,
+        "max_y": 5667700.0,
+        "center_lat": 51.13795,
+        "center_lon": 71.43795,
+        "ndvi": 0.05,
+        "built_up_frac": 0.6652,
+        "bare_ground_frac": 0.284,
+        "water_frac": 0.0233,
+        "lst_celsius": 41.534,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 83.33,
+        "ndvi_deficit_pct": 87.15
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4358,
+              51.1366
+            ],
+            [
+              71.4401,
+              51.1366
+            ],
+            [
+              71.4401,
+              51.1393
+            ],
+            [
+              71.4358,
+              51.1393
+            ],
+            [
+              71.4358,
+              51.1366
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_08_07",
+      "properties": {
+        "grid_id": "AST_08_07",
+        "row": 8,
+        "col": 7,
+        "block_id": "BLK_2_2",
+        "crs": "EPSG:32642",
+        "min_x": 667100.0,
+        "min_y": 5667400.0,
+        "max_x": 667400.0,
+        "max_y": 5667700.0,
+        "center_lat": 51.13795,
+        "center_lon": 71.44225,
+        "ndvi": 0.05,
+        "built_up_frac": 0.6898,
+        "bare_ground_frac": 0.2816,
+        "water_frac": 0.0011,
+        "lst_celsius": 42.524,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 95.14,
+        "ndvi_deficit_pct": 87.15
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4401,
+              51.1366
+            ],
+            [
+              71.4444,
+              51.1366
+            ],
+            [
+              71.4444,
+              51.1393
+            ],
+            [
+              71.4401,
+              51.1393
+            ],
+            [
+              71.4401,
+              51.1366
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_08_08",
+      "properties": {
+        "grid_id": "AST_08_08",
+        "row": 8,
+        "col": 8,
+        "block_id": "BLK_2_2",
+        "crs": "EPSG:32642",
+        "min_x": 667400.0,
+        "min_y": 5667400.0,
+        "max_x": 667700.0,
+        "max_y": 5667700.0,
+        "center_lat": 51.13795,
+        "center_lon": 71.44655,
+        "ndvi": 0.05,
+        "built_up_frac": 0.4904,
+        "bare_ground_frac": 0.4581,
+        "water_frac": 0.024,
+        "lst_celsius": 39.442,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 51.39,
+        "ndvi_deficit_pct": 87.15
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4444,
+              51.1366
+            ],
+            [
+              71.4487,
+              51.1366
+            ],
+            [
+              71.4487,
+              51.1393
+            ],
+            [
+              71.4444,
+              51.1393
+            ],
+            [
+              71.4444,
+              51.1366
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_08_09",
+      "properties": {
+        "grid_id": "AST_08_09",
+        "row": 8,
+        "col": 9,
+        "block_id": "BLK_2_3",
+        "crs": "EPSG:32642",
+        "min_x": 667700.0,
+        "min_y": 5667400.0,
+        "max_x": 668000.0,
+        "max_y": 5667700.0,
+        "center_lat": 51.13795,
+        "center_lon": 71.45085,
+        "ndvi": 0.05,
+        "built_up_frac": 0.4989,
+        "bare_ground_frac": 0.4495,
+        "water_frac": 0.024,
+        "lst_celsius": 40.641,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 73.61,
+        "ndvi_deficit_pct": 87.15
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4487,
+              51.1366
+            ],
+            [
+              71.453,
+              51.1366
+            ],
+            [
+              71.453,
+              51.1393
+            ],
+            [
+              71.4487,
+              51.1393
+            ],
+            [
+              71.4487,
+              51.1366
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_08_10",
+      "properties": {
+        "grid_id": "AST_08_10",
+        "row": 8,
+        "col": 10,
+        "block_id": "BLK_2_3",
+        "crs": "EPSG:32642",
+        "min_x": 668000.0,
+        "min_y": 5667400.0,
+        "max_x": 668300.0,
+        "max_y": 5667700.0,
+        "center_lat": 51.13795,
+        "center_lon": 71.45515,
+        "ndvi": 0.065,
+        "built_up_frac": 0.5254,
+        "bare_ground_frac": 0.4137,
+        "water_frac": 0.0251,
+        "lst_celsius": 41.091,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 78.47,
+        "ndvi_deficit_pct": 65.28
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.453,
+              51.1366
+            ],
+            [
+              71.4573,
+              51.1366
+            ],
+            [
+              71.4573,
+              51.1393
+            ],
+            [
+              71.453,
+              51.1393
+            ],
+            [
+              71.453,
+              51.1366
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_08_11",
+      "properties": {
+        "grid_id": "AST_08_11",
+        "row": 8,
+        "col": 11,
+        "block_id": "BLK_2_3",
+        "crs": "EPSG:32642",
+        "min_x": 668300.0,
+        "min_y": 5667400.0,
+        "max_x": 668600.0,
+        "max_y": 5667700.0,
+        "center_lat": 51.13795,
+        "center_lon": 71.45945,
+        "ndvi": 0.0638,
+        "built_up_frac": 0.3886,
+        "bare_ground_frac": 0.55,
+        "water_frac": 0.0255,
+        "lst_celsius": 38.885,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 42.36,
+        "ndvi_deficit_pct": 66.32
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4573,
+              51.1366
+            ],
+            [
+              71.4616,
+              51.1366
+            ],
+            [
+              71.4616,
+              51.1393
+            ],
+            [
+              71.4573,
+              51.1393
+            ],
+            [
+              71.4573,
+              51.1366
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_09_00",
+      "properties": {
+        "grid_id": "AST_09_00",
+        "row": 9,
+        "col": 0,
+        "block_id": "BLK_3_0",
+        "crs": "EPSG:32642",
+        "min_x": 665000.0,
+        "min_y": 5667700.0,
+        "max_x": 665300.0,
+        "max_y": 5668000.0,
+        "center_lat": 51.14065,
+        "center_lon": 71.41215,
+        "ndvi": 0.1436,
+        "built_up_frac": 0.2374,
+        "bare_ground_frac": 0.55,
+        "water_frac": 0.0081,
+        "lst_celsius": 37.685,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 25.69,
+        "ndvi_deficit_pct": 23.61
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.41,
+              51.1393
+            ],
+            [
+              71.4143,
+              51.1393
+            ],
+            [
+              71.4143,
+              51.142
+            ],
+            [
+              71.41,
+              51.142
+            ],
+            [
+              71.41,
+              51.1393
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_09_01",
+      "properties": {
+        "grid_id": "AST_09_01",
+        "row": 9,
+        "col": 1,
+        "block_id": "BLK_3_0",
+        "crs": "EPSG:32642",
+        "min_x": 665300.0,
+        "min_y": 5667700.0,
+        "max_x": 665600.0,
+        "max_y": 5668000.0,
+        "center_lat": 51.14065,
+        "center_lon": 71.41645,
+        "ndvi": 0.0562,
+        "built_up_frac": 0.261,
+        "bare_ground_frac": 0.55,
+        "water_frac": 0.0016,
+        "lst_celsius": 38.529,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 34.72,
+        "ndvi_deficit_pct": 72.22
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4143,
+              51.1393
+            ],
+            [
+              71.4186,
+              51.1393
+            ],
+            [
+              71.4186,
+              51.142
+            ],
+            [
+              71.4143,
+              51.142
+            ],
+            [
+              71.4143,
+              51.1393
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_09_02",
+      "properties": {
+        "grid_id": "AST_09_02",
+        "row": 9,
+        "col": 2,
+        "block_id": "BLK_3_0",
+        "crs": "EPSG:32642",
+        "min_x": 665600.0,
+        "min_y": 5667700.0,
+        "max_x": 665900.0,
+        "max_y": 5668000.0,
+        "center_lat": 51.14065,
+        "center_lon": 71.42075,
+        "ndvi": 0.119,
+        "built_up_frac": 0.3982,
+        "bare_ground_frac": 0.5151,
+        "water_frac": 0.0213,
+        "lst_celsius": 38.537,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 35.42,
+        "ndvi_deficit_pct": 32.64
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4186,
+              51.1393
+            ],
+            [
+              71.4229,
+              51.1393
+            ],
+            [
+              71.4229,
+              51.142
+            ],
+            [
+              71.4186,
+              51.142
+            ],
+            [
+              71.4186,
+              51.1393
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_09_03",
+      "properties": {
+        "grid_id": "AST_09_03",
+        "row": 9,
+        "col": 3,
+        "block_id": "BLK_3_1",
+        "crs": "EPSG:32642",
+        "min_x": 665900.0,
+        "min_y": 5667700.0,
+        "max_x": 666200.0,
+        "max_y": 5668000.0,
+        "center_lat": 51.14065,
+        "center_lon": 71.42505,
+        "ndvi": 0.05,
+        "built_up_frac": 0.4382,
+        "bare_ground_frac": 0.5049,
+        "water_frac": 0.0294,
+        "lst_celsius": 40.26,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 68.75,
+        "ndvi_deficit_pct": 87.15
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4229,
+              51.1393
+            ],
+            [
+              71.4272,
+              51.1393
+            ],
+            [
+              71.4272,
+              51.142
+            ],
+            [
+              71.4229,
+              51.142
+            ],
+            [
+              71.4229,
+              51.1393
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_09_04",
+      "properties": {
+        "grid_id": "AST_09_04",
+        "row": 9,
+        "col": 4,
+        "block_id": "BLK_3_1",
+        "crs": "EPSG:32642",
+        "min_x": 666200.0,
+        "min_y": 5667700.0,
+        "max_x": 666500.0,
+        "max_y": 5668000.0,
+        "center_lat": 51.14065,
+        "center_lon": 71.42935,
+        "ndvi": 0.0651,
+        "built_up_frac": 0.5157,
+        "bare_ground_frac": 0.4313,
+        "water_frac": 0.0172,
+        "lst_celsius": 41.102,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 79.86,
+        "ndvi_deficit_pct": 64.58
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4272,
+              51.1393
+            ],
+            [
+              71.4315,
+              51.1393
+            ],
+            [
+              71.4315,
+              51.142
+            ],
+            [
+              71.4272,
+              51.142
+            ],
+            [
+              71.4272,
+              51.1393
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_09_05",
+      "properties": {
+        "grid_id": "AST_09_05",
+        "row": 9,
+        "col": 5,
+        "block_id": "BLK_3_1",
+        "crs": "EPSG:32642",
+        "min_x": 666500.0,
+        "min_y": 5667700.0,
+        "max_x": 666800.0,
+        "max_y": 5668000.0,
+        "center_lat": 51.14065,
+        "center_lon": 71.43365,
+        "ndvi": 0.0831,
+        "built_up_frac": 0.5457,
+        "bare_ground_frac": 0.3912,
+        "water_frac": 0.0173,
+        "lst_celsius": 40.272,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 69.44,
+        "ndvi_deficit_pct": 54.17
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4315,
+              51.1393
+            ],
+            [
+              71.4358,
+              51.1393
+            ],
+            [
+              71.4358,
+              51.142
+            ],
+            [
+              71.4315,
+              51.142
+            ],
+            [
+              71.4315,
+              51.1393
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_09_06",
+      "properties": {
+        "grid_id": "AST_09_06",
+        "row": 9,
+        "col": 6,
+        "block_id": "BLK_3_2",
+        "crs": "EPSG:32642",
+        "min_x": 666800.0,
+        "min_y": 5667700.0,
+        "max_x": 667100.0,
+        "max_y": 5668000.0,
+        "center_lat": 51.14065,
+        "center_lon": 71.43795,
+        "ndvi": 0.05,
+        "built_up_frac": 0.6472,
+        "bare_ground_frac": 0.3209,
+        "water_frac": 0.0045,
+        "lst_celsius": 41.972,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 86.81,
+        "ndvi_deficit_pct": 87.15
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4358,
+              51.1393
+            ],
+            [
+              71.4401,
+              51.1393
+            ],
+            [
+              71.4401,
+              51.142
+            ],
+            [
+              71.4358,
+              51.142
+            ],
+            [
+              71.4358,
+              51.1393
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_09_07",
+      "properties": {
+        "grid_id": "AST_09_07",
+        "row": 9,
+        "col": 7,
+        "block_id": "BLK_3_2",
+        "crs": "EPSG:32642",
+        "min_x": 667100.0,
+        "min_y": 5667700.0,
+        "max_x": 667400.0,
+        "max_y": 5668000.0,
+        "center_lat": 51.14065,
+        "center_lon": 71.44225,
+        "ndvi": 0.05,
+        "built_up_frac": 0.6833,
+        "bare_ground_frac": 0.2856,
+        "water_frac": 0.0036,
+        "lst_celsius": 42.148,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 87.5,
+        "ndvi_deficit_pct": 87.15
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4401,
+              51.1393
+            ],
+            [
+              71.4444,
+              51.1393
+            ],
+            [
+              71.4444,
+              51.142
+            ],
+            [
+              71.4401,
+              51.142
+            ],
+            [
+              71.4401,
+              51.1393
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_09_08",
+      "properties": {
+        "grid_id": "AST_09_08",
+        "row": 9,
+        "col": 8,
+        "block_id": "BLK_3_2",
+        "crs": "EPSG:32642",
+        "min_x": 667400.0,
+        "min_y": 5667700.0,
+        "max_x": 667700.0,
+        "max_y": 5668000.0,
+        "center_lat": 51.14065,
+        "center_lon": 71.44655,
+        "ndvi": 0.0638,
+        "built_up_frac": 0.5916,
+        "bare_ground_frac": 0.3605,
+        "water_frac": 0.0128,
+        "lst_celsius": 41.092,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 79.17,
+        "ndvi_deficit_pct": 66.32
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4444,
+              51.1393
+            ],
+            [
+              71.4487,
+              51.1393
+            ],
+            [
+              71.4487,
+              51.142
+            ],
+            [
+              71.4444,
+              51.142
+            ],
+            [
+              71.4444,
+              51.1393
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_09_09",
+      "properties": {
+        "grid_id": "AST_09_09",
+        "row": 9,
+        "col": 9,
+        "block_id": "BLK_3_3",
+        "crs": "EPSG:32642",
+        "min_x": 667700.0,
+        "min_y": 5667700.0,
+        "max_x": 668000.0,
+        "max_y": 5668000.0,
+        "center_lat": 51.14065,
+        "center_lon": 71.45085,
+        "ndvi": 0.05,
+        "built_up_frac": 0.4891,
+        "bare_ground_frac": 0.4711,
+        "water_frac": 0.0123,
+        "lst_celsius": 39.694,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 58.33,
+        "ndvi_deficit_pct": 87.15
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4487,
+              51.1393
+            ],
+            [
+              71.453,
+              51.1393
+            ],
+            [
+              71.453,
+              51.142
+            ],
+            [
+              71.4487,
+              51.142
+            ],
+            [
+              71.4487,
+              51.1393
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_09_10",
+      "properties": {
+        "grid_id": "AST_09_10",
+        "row": 9,
+        "col": 10,
+        "block_id": "BLK_3_3",
+        "crs": "EPSG:32642",
+        "min_x": 668000.0,
+        "min_y": 5667700.0,
+        "max_x": 668300.0,
+        "max_y": 5668000.0,
+        "center_lat": 51.14065,
+        "center_lon": 71.45515,
+        "ndvi": 0.0699,
+        "built_up_frac": 0.339,
+        "bare_ground_frac": 0.55,
+        "water_frac": 0.0011,
+        "lst_celsius": 39.938,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 61.11,
+        "ndvi_deficit_pct": 61.81
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.453,
+              51.1393
+            ],
+            [
+              71.4573,
+              51.1393
+            ],
+            [
+              71.4573,
+              51.142
+            ],
+            [
+              71.453,
+              51.142
+            ],
+            [
+              71.453,
+              51.1393
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_09_11",
+      "properties": {
+        "grid_id": "AST_09_11",
+        "row": 9,
+        "col": 11,
+        "block_id": "BLK_3_3",
+        "crs": "EPSG:32642",
+        "min_x": 668300.0,
+        "min_y": 5667700.0,
+        "max_x": 668600.0,
+        "max_y": 5668000.0,
+        "center_lat": 51.14065,
+        "center_lon": 71.45945,
+        "ndvi": 0.1116,
+        "built_up_frac": 0.4103,
+        "bare_ground_frac": 0.5112,
+        "water_frac": 0.0172,
+        "lst_celsius": 38.873,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 41.67,
+        "ndvi_deficit_pct": 36.11
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4573,
+              51.1393
+            ],
+            [
+              71.4616,
+              51.1393
+            ],
+            [
+              71.4616,
+              51.142
+            ],
+            [
+              71.4573,
+              51.142
+            ],
+            [
+              71.4573,
+              51.1393
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_10_00",
+      "properties": {
+        "grid_id": "AST_10_00",
+        "row": 10,
+        "col": 0,
+        "block_id": "BLK_3_0",
+        "crs": "EPSG:32642",
+        "min_x": 665000.0,
+        "min_y": 5668000.0,
+        "max_x": 665300.0,
+        "max_y": 5668300.0,
+        "center_lat": 51.14335,
+        "center_lon": 71.41215,
+        "ndvi": 0.1433,
+        "built_up_frac": 0.2461,
+        "bare_ground_frac": 0.55,
+        "water_frac": 0.0196,
+        "lst_celsius": 36.78,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 19.44,
+        "ndvi_deficit_pct": 24.31
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.41,
+              51.142
+            ],
+            [
+              71.4143,
+              51.142
+            ],
+            [
+              71.4143,
+              51.1447
+            ],
+            [
+              71.41,
+              51.1447
+            ],
+            [
+              71.41,
+              51.142
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_10_01",
+      "properties": {
+        "grid_id": "AST_10_01",
+        "row": 10,
+        "col": 1,
+        "block_id": "BLK_3_0",
+        "crs": "EPSG:32642",
+        "min_x": 665300.0,
+        "min_y": 5668000.0,
+        "max_x": 665600.0,
+        "max_y": 5668300.0,
+        "center_lat": 51.14335,
+        "center_lon": 71.41645,
+        "ndvi": 0.1085,
+        "built_up_frac": 0.367,
+        "bare_ground_frac": 0.55,
+        "water_frac": 0.0129,
+        "lst_celsius": 39.984,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 63.19,
+        "ndvi_deficit_pct": 38.19
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4143,
+              51.142
+            ],
+            [
+              71.4186,
+              51.142
+            ],
+            [
+              71.4186,
+              51.1447
+            ],
+            [
+              71.4143,
+              51.1447
+            ],
+            [
+              71.4143,
+              51.142
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_10_02",
+      "properties": {
+        "grid_id": "AST_10_02",
+        "row": 10,
+        "col": 2,
+        "block_id": "BLK_3_0",
+        "crs": "EPSG:32642",
+        "min_x": 665600.0,
+        "min_y": 5668000.0,
+        "max_x": 665900.0,
+        "max_y": 5668300.0,
+        "center_lat": 51.14335,
+        "center_lon": 71.42075,
+        "ndvi": 0.0998,
+        "built_up_frac": 0.3633,
+        "bare_ground_frac": 0.55,
+        "water_frac": 0.0221,
+        "lst_celsius": 39.078,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 45.83,
+        "ndvi_deficit_pct": 44.44
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4186,
+              51.142
+            ],
+            [
+              71.4229,
+              51.142
+            ],
+            [
+              71.4229,
+              51.1447
+            ],
+            [
+              71.4186,
+              51.1447
+            ],
+            [
+              71.4186,
+              51.142
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_10_03",
+      "properties": {
+        "grid_id": "AST_10_03",
+        "row": 10,
+        "col": 3,
+        "block_id": "BLK_3_1",
+        "crs": "EPSG:32642",
+        "min_x": 665900.0,
+        "min_y": 5668000.0,
+        "max_x": 666200.0,
+        "max_y": 5668300.0,
+        "center_lat": 51.14335,
+        "center_lon": 71.42505,
+        "ndvi": 0.0526,
+        "built_up_frac": 0.3947,
+        "bare_ground_frac": 0.55,
+        "water_frac": 0.0156,
+        "lst_celsius": 40.034,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 65.28,
+        "ndvi_deficit_pct": 73.61
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4229,
+              51.142
+            ],
+            [
+              71.4272,
+              51.142
+            ],
+            [
+              71.4272,
+              51.1447
+            ],
+            [
+              71.4229,
+              51.1447
+            ],
+            [
+              71.4229,
+              51.142
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_10_04",
+      "properties": {
+        "grid_id": "AST_10_04",
+        "row": 10,
+        "col": 4,
+        "block_id": "BLK_3_1",
+        "crs": "EPSG:32642",
+        "min_x": 666200.0,
+        "min_y": 5668000.0,
+        "max_x": 666500.0,
+        "max_y": 5668300.0,
+        "center_lat": 51.14335,
+        "center_lon": 71.42935,
+        "ndvi": 0.0972,
+        "built_up_frac": 0.3897,
+        "bare_ground_frac": 0.542,
+        "water_frac": 0.0148,
+        "lst_celsius": 39.47,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 53.47,
+        "ndvi_deficit_pct": 45.83
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4272,
+              51.142
+            ],
+            [
+              71.4315,
+              51.142
+            ],
+            [
+              71.4315,
+              51.1447
+            ],
+            [
+              71.4272,
+              51.1447
+            ],
+            [
+              71.4272,
+              51.142
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_10_05",
+      "properties": {
+        "grid_id": "AST_10_05",
+        "row": 10,
+        "col": 5,
+        "block_id": "BLK_3_1",
+        "crs": "EPSG:32642",
+        "min_x": 666500.0,
+        "min_y": 5668000.0,
+        "max_x": 666800.0,
+        "max_y": 5668300.0,
+        "center_lat": 51.14335,
+        "center_lon": 71.43365,
+        "ndvi": 0.0537,
+        "built_up_frac": 0.5354,
+        "bare_ground_frac": 0.4334,
+        "water_frac": 0.0017,
+        "lst_celsius": 41.22,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 81.25,
+        "ndvi_deficit_pct": 72.92
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4315,
+              51.142
+            ],
+            [
+              71.4358,
+              51.142
+            ],
+            [
+              71.4358,
+              51.1447
+            ],
+            [
+              71.4315,
+              51.1447
+            ],
+            [
+              71.4315,
+              51.142
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_10_06",
+      "properties": {
+        "grid_id": "AST_10_06",
+        "row": 10,
+        "col": 6,
+        "block_id": "BLK_3_2",
+        "crs": "EPSG:32642",
+        "min_x": 666800.0,
+        "min_y": 5668000.0,
+        "max_x": 667100.0,
+        "max_y": 5668300.0,
+        "center_lat": 51.14335,
+        "center_lon": 71.43795,
+        "ndvi": 0.05,
+        "built_up_frac": 0.4623,
+        "bare_ground_frac": 0.5008,
+        "water_frac": 0.0094,
+        "lst_celsius": 40.324,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 70.14,
+        "ndvi_deficit_pct": 87.15
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4358,
+              51.142
+            ],
+            [
+              71.4401,
+              51.142
+            ],
+            [
+              71.4401,
+              51.1447
+            ],
+            [
+              71.4358,
+              51.1447
+            ],
+            [
+              71.4358,
+              51.142
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_10_07",
+      "properties": {
+        "grid_id": "AST_10_07",
+        "row": 10,
+        "col": 7,
+        "block_id": "BLK_3_2",
+        "crs": "EPSG:32642",
+        "min_x": 667100.0,
+        "min_y": 5668000.0,
+        "max_x": 667400.0,
+        "max_y": 5668300.0,
+        "center_lat": 51.14335,
+        "center_lon": 71.44225,
+        "ndvi": 0.1196,
+        "built_up_frac": 0.3508,
+        "bare_ground_frac": 0.55,
+        "water_frac": 0.0257,
+        "lst_celsius": 38.796,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 40.28,
+        "ndvi_deficit_pct": 31.94
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4401,
+              51.142
+            ],
+            [
+              71.4444,
+              51.142
+            ],
+            [
+              71.4444,
+              51.1447
+            ],
+            [
+              71.4401,
+              51.1447
+            ],
+            [
+              71.4401,
+              51.142
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_10_08",
+      "properties": {
+        "grid_id": "AST_10_08",
+        "row": 10,
+        "col": 8,
+        "block_id": "BLK_3_2",
+        "crs": "EPSG:32642",
+        "min_x": 667400.0,
+        "min_y": 5668000.0,
+        "max_x": 667700.0,
+        "max_y": 5668300.0,
+        "center_lat": 51.14335,
+        "center_lon": 71.44655,
+        "ndvi": 0.05,
+        "built_up_frac": 0.3976,
+        "bare_ground_frac": 0.55,
+        "water_frac": 0.0036,
+        "lst_celsius": 39.749,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 59.03,
+        "ndvi_deficit_pct": 87.15
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4444,
+              51.142
+            ],
+            [
+              71.4487,
+              51.142
+            ],
+            [
+              71.4487,
+              51.1447
+            ],
+            [
+              71.4444,
+              51.1447
+            ],
+            [
+              71.4444,
+              51.142
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_10_09",
+      "properties": {
+        "grid_id": "AST_10_09",
+        "row": 10,
+        "col": 9,
+        "block_id": "BLK_3_3",
+        "crs": "EPSG:32642",
+        "min_x": 667700.0,
+        "min_y": 5668000.0,
+        "max_x": 668000.0,
+        "max_y": 5668300.0,
+        "center_lat": 51.14335,
+        "center_lon": 71.45085,
+        "ndvi": 0.0613,
+        "built_up_frac": 0.5434,
+        "bare_ground_frac": 0.3998,
+        "water_frac": 0.0232,
+        "lst_celsius": 40.896,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 75.0,
+        "ndvi_deficit_pct": 68.75
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4487,
+              51.142
+            ],
+            [
+              71.453,
+              51.142
+            ],
+            [
+              71.453,
+              51.1447
+            ],
+            [
+              71.4487,
+              51.1447
+            ],
+            [
+              71.4487,
+              51.142
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_10_10",
+      "properties": {
+        "grid_id": "AST_10_10",
+        "row": 10,
+        "col": 10,
+        "block_id": "BLK_3_3",
+        "crs": "EPSG:32642",
+        "min_x": 668000.0,
+        "min_y": 5668000.0,
+        "max_x": 668300.0,
+        "max_y": 5668300.0,
+        "center_lat": 51.14335,
+        "center_lon": 71.45515,
+        "ndvi": 0.1001,
+        "built_up_frac": 0.2562,
+        "bare_ground_frac": 0.55,
+        "water_frac": 0.0116,
+        "lst_celsius": 37.603,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 24.31,
+        "ndvi_deficit_pct": 43.75
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.453,
+              51.142
+            ],
+            [
+              71.4573,
+              51.142
+            ],
+            [
+              71.4573,
+              51.1447
+            ],
+            [
+              71.453,
+              51.1447
+            ],
+            [
+              71.453,
+              51.142
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_10_11",
+      "properties": {
+        "grid_id": "AST_10_11",
+        "row": 10,
+        "col": 11,
+        "block_id": "BLK_3_3",
+        "crs": "EPSG:32642",
+        "min_x": 668300.0,
+        "min_y": 5668000.0,
+        "max_x": 668600.0,
+        "max_y": 5668300.0,
+        "center_lat": 51.14335,
+        "center_lon": 71.45945,
+        "ndvi": 0.1349,
+        "built_up_frac": 0.3506,
+        "bare_ground_frac": 0.55,
+        "water_frac": 0.0158,
+        "lst_celsius": 37.957,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 29.17,
+        "ndvi_deficit_pct": 25.69
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4573,
+              51.142
+            ],
+            [
+              71.4616,
+              51.142
+            ],
+            [
+              71.4616,
+              51.1447
+            ],
+            [
+              71.4573,
+              51.1447
+            ],
+            [
+              71.4573,
+              51.142
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_11_00",
+      "properties": {
+        "grid_id": "AST_11_00",
+        "row": 11,
+        "col": 0,
+        "block_id": "BLK_3_0",
+        "crs": "EPSG:32642",
+        "min_x": 665000.0,
+        "min_y": 5668300.0,
+        "max_x": 665300.0,
+        "max_y": 5668600.0,
+        "center_lat": 51.14605,
+        "center_lon": 71.41215,
+        "ndvi": 0.0862,
+        "built_up_frac": 0.2921,
+        "bare_ground_frac": 0.55,
+        "water_frac": 0.0297,
+        "lst_celsius": 37.705,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 26.39,
+        "ndvi_deficit_pct": 52.08
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.41,
+              51.1447
+            ],
+            [
+              71.4143,
+              51.1447
+            ],
+            [
+              71.4143,
+              51.1474
+            ],
+            [
+              71.41,
+              51.1474
+            ],
+            [
+              71.41,
+              51.1447
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_11_01",
+      "properties": {
+        "grid_id": "AST_11_01",
+        "row": 11,
+        "col": 1,
+        "block_id": "BLK_3_0",
+        "crs": "EPSG:32642",
+        "min_x": 665300.0,
+        "min_y": 5668300.0,
+        "max_x": 665600.0,
+        "max_y": 5668600.0,
+        "center_lat": 51.14605,
+        "center_lon": 71.41645,
+        "ndvi": 0.1739,
+        "built_up_frac": 0.3463,
+        "bare_ground_frac": 0.55,
+        "water_frac": 0.0042,
+        "lst_celsius": 37.604,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 25.0,
+        "ndvi_deficit_pct": 20.14
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4143,
+              51.1447
+            ],
+            [
+              71.4186,
+              51.1447
+            ],
+            [
+              71.4186,
+              51.1474
+            ],
+            [
+              71.4143,
+              51.1474
+            ],
+            [
+              71.4143,
+              51.1447
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_11_02",
+      "properties": {
+        "grid_id": "AST_11_02",
+        "row": 11,
+        "col": 2,
+        "block_id": "BLK_3_0",
+        "crs": "EPSG:32642",
+        "min_x": 665600.0,
+        "min_y": 5668300.0,
+        "max_x": 665900.0,
+        "max_y": 5668600.0,
+        "center_lat": 51.14605,
+        "center_lon": 71.42075,
+        "ndvi": 0.1197,
+        "built_up_frac": 0.3862,
+        "bare_ground_frac": 0.5254,
+        "water_frac": 0.0227,
+        "lst_celsius": 39.407,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 50.69,
+        "ndvi_deficit_pct": 31.25
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4186,
+              51.1447
+            ],
+            [
+              71.4229,
+              51.1447
+            ],
+            [
+              71.4229,
+              51.1474
+            ],
+            [
+              71.4186,
+              51.1474
+            ],
+            [
+              71.4186,
+              51.1447
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_11_03",
+      "properties": {
+        "grid_id": "AST_11_03",
+        "row": 11,
+        "col": 3,
+        "block_id": "BLK_3_1",
+        "crs": "EPSG:32642",
+        "min_x": 665900.0,
+        "min_y": 5668300.0,
+        "max_x": 666200.0,
+        "max_y": 5668600.0,
+        "center_lat": 51.14605,
+        "center_lon": 71.42505,
+        "ndvi": 0.0827,
+        "built_up_frac": 0.3109,
+        "bare_ground_frac": 0.55,
+        "water_frac": 0.0054,
+        "lst_celsius": 38.747,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 38.19,
+        "ndvi_deficit_pct": 54.86
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4229,
+              51.1447
+            ],
+            [
+              71.4272,
+              51.1447
+            ],
+            [
+              71.4272,
+              51.1474
+            ],
+            [
+              71.4229,
+              51.1474
+            ],
+            [
+              71.4229,
+              51.1447
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_11_04",
+      "properties": {
+        "grid_id": "AST_11_04",
+        "row": 11,
+        "col": 4,
+        "block_id": "BLK_3_1",
+        "crs": "EPSG:32642",
+        "min_x": 666200.0,
+        "min_y": 5668300.0,
+        "max_x": 666500.0,
+        "max_y": 5668600.0,
+        "center_lat": 51.14605,
+        "center_lon": 71.42935,
+        "ndvi": 0.0714,
+        "built_up_frac": 0.2685,
+        "bare_ground_frac": 0.55,
+        "water_frac": 0.0088,
+        "lst_celsius": 38.681,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 36.11,
+        "ndvi_deficit_pct": 59.72
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4272,
+              51.1447
+            ],
+            [
+              71.4315,
+              51.1447
+            ],
+            [
+              71.4315,
+              51.1474
+            ],
+            [
+              71.4272,
+              51.1474
+            ],
+            [
+              71.4272,
+              51.1447
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_11_05",
+      "properties": {
+        "grid_id": "AST_11_05",
+        "row": 11,
+        "col": 5,
+        "block_id": "BLK_3_1",
+        "crs": "EPSG:32642",
+        "min_x": 666500.0,
+        "min_y": 5668300.0,
+        "max_x": 666800.0,
+        "max_y": 5668600.0,
+        "center_lat": 51.14605,
+        "center_lon": 71.43365,
+        "ndvi": 0.05,
+        "built_up_frac": 0.2394,
+        "bare_ground_frac": 0.55,
+        "water_frac": 0.0025,
+        "lst_celsius": 37.76,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 28.47,
+        "ndvi_deficit_pct": 87.15
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4315,
+              51.1447
+            ],
+            [
+              71.4358,
+              51.1447
+            ],
+            [
+              71.4358,
+              51.1474
+            ],
+            [
+              71.4315,
+              51.1474
+            ],
+            [
+              71.4315,
+              51.1447
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_11_06",
+      "properties": {
+        "grid_id": "AST_11_06",
+        "row": 11,
+        "col": 6,
+        "block_id": "BLK_3_2",
+        "crs": "EPSG:32642",
+        "min_x": 666800.0,
+        "min_y": 5668300.0,
+        "max_x": 667100.0,
+        "max_y": 5668600.0,
+        "center_lat": 51.14605,
+        "center_lon": 71.43795,
+        "ndvi": 0.0755,
+        "built_up_frac": 0.4053,
+        "bare_ground_frac": 0.5336,
+        "water_frac": 0.0195,
+        "lst_celsius": 39.488,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 54.86,
+        "ndvi_deficit_pct": 58.33
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4358,
+              51.1447
+            ],
+            [
+              71.4401,
+              51.1447
+            ],
+            [
+              71.4401,
+              51.1474
+            ],
+            [
+              71.4358,
+              51.1474
+            ],
+            [
+              71.4358,
+              51.1447
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_11_07",
+      "properties": {
+        "grid_id": "AST_11_07",
+        "row": 11,
+        "col": 7,
+        "block_id": "BLK_3_2",
+        "crs": "EPSG:32642",
+        "min_x": 667100.0,
+        "min_y": 5668300.0,
+        "max_x": 667400.0,
+        "max_y": 5668600.0,
+        "center_lat": 51.14605,
+        "center_lon": 71.44225,
+        "ndvi": 0.1159,
+        "built_up_frac": 0.3953,
+        "bare_ground_frac": 0.53,
+        "water_frac": 0.011,
+        "lst_celsius": 39.262,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 48.61,
+        "ndvi_deficit_pct": 33.33
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4401,
+              51.1447
+            ],
+            [
+              71.4444,
+              51.1447
+            ],
+            [
+              71.4444,
+              51.1474
+            ],
+            [
+              71.4401,
+              51.1474
+            ],
+            [
+              71.4401,
+              51.1447
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_11_08",
+      "properties": {
+        "grid_id": "AST_11_08",
+        "row": 11,
+        "col": 8,
+        "block_id": "BLK_3_2",
+        "crs": "EPSG:32642",
+        "min_x": 667400.0,
+        "min_y": 5668300.0,
+        "max_x": 667700.0,
+        "max_y": 5668600.0,
+        "center_lat": 51.14605,
+        "center_lon": 71.44655,
+        "ndvi": 0.1048,
+        "built_up_frac": 0.3856,
+        "bare_ground_frac": 0.5423,
+        "water_frac": 0.0145,
+        "lst_celsius": 39.945,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 61.81,
+        "ndvi_deficit_pct": 40.97
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4444,
+              51.1447
+            ],
+            [
+              71.4487,
+              51.1447
+            ],
+            [
+              71.4487,
+              51.1474
+            ],
+            [
+              71.4444,
+              51.1474
+            ],
+            [
+              71.4444,
+              51.1447
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_11_09",
+      "properties": {
+        "grid_id": "AST_11_09",
+        "row": 11,
+        "col": 9,
+        "block_id": "BLK_3_3",
+        "crs": "EPSG:32642",
+        "min_x": 667700.0,
+        "min_y": 5668300.0,
+        "max_x": 668000.0,
+        "max_y": 5668600.0,
+        "center_lat": 51.14605,
+        "center_lon": 71.45085,
+        "ndvi": 0.0705,
+        "built_up_frac": 0.3274,
+        "bare_ground_frac": 0.55,
+        "water_frac": 0.0273,
+        "lst_celsius": 38.269,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 31.25,
+        "ndvi_deficit_pct": 61.11
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4487,
+              51.1447
+            ],
+            [
+              71.453,
+              51.1447
+            ],
+            [
+              71.453,
+              51.1474
+            ],
+            [
+              71.4487,
+              51.1474
+            ],
+            [
+              71.4487,
+              51.1447
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_11_10",
+      "properties": {
+        "grid_id": "AST_11_10",
+        "row": 11,
+        "col": 10,
+        "block_id": "BLK_3_3",
+        "crs": "EPSG:32642",
+        "min_x": 668000.0,
+        "min_y": 5668300.0,
+        "max_x": 668300.0,
+        "max_y": 5668600.0,
+        "center_lat": 51.14605,
+        "center_lon": 71.45515,
+        "ndvi": 0.0888,
+        "built_up_frac": 0.2242,
+        "bare_ground_frac": 0.55,
+        "water_frac": 0.015,
+        "lst_celsius": 36.985,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 20.14,
+        "ndvi_deficit_pct": 50.69
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.453,
+              51.1447
+            ],
+            [
+              71.4573,
+              51.1447
+            ],
+            [
+              71.4573,
+              51.1474
+            ],
+            [
+              71.453,
+              51.1474
+            ],
+            [
+              71.453,
+              51.1447
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "AST_11_11",
+      "properties": {
+        "grid_id": "AST_11_11",
+        "row": 11,
+        "col": 11,
+        "block_id": "BLK_3_3",
+        "crs": "EPSG:32642",
+        "min_x": 668300.0,
+        "min_y": 5668300.0,
+        "max_x": 668600.0,
+        "max_y": 5668600.0,
+        "center_lat": 51.14605,
+        "center_lon": 71.45945,
+        "ndvi": 0.1198,
+        "built_up_frac": 0.2619,
+        "bare_ground_frac": 0.55,
+        "water_frac": 0.0275,
+        "lst_celsius": 37.005,
+        "valid_pixel_frac": 1.0,
+        "lst_pct": 20.83,
+        "ndvi_deficit_pct": 30.56
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              71.4573,
+              51.1447
+            ],
+            [
+              71.4616,
+              51.1447
+            ],
+            [
+              71.4616,
+              51.1474
+            ],
+            [
+              71.4573,
+              51.1474
+            ],
+            [
+              71.4573,
+              51.1447
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
